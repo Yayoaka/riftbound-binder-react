@@ -1,6 +1,6 @@
 import Card from "./Card";
 
-function CardGrid({ cards }) {
+function CardGrid({ cards, onToggleOwned, onChangeQuantity }) {
   if (cards.length === 0) {
     return <p>Aucune carte trouvée.</p>;
   }
@@ -8,7 +8,12 @@ function CardGrid({ cards }) {
   return (
     <main className="card-grid">
       {cards.map(card => (
-        <Card key={card.id} card={card} />
+        <Card
+          key={card.id}
+          card={card}
+          onToggleOwned={onToggleOwned}
+          onChangeQuantity={onChangeQuantity}
+        />
       ))}
     </main>
   );
