@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import CardGrid from "./components/CardGrid";
 import Filters from "./components/Filters";
 import cardsData from "./data/cards.json";
+import Progress from "./components/Progress";
 
 function App() {
   const [cards, setCards] = useState(() => {
@@ -63,7 +64,7 @@ function App() {
     setOwned("");
   }
 
-  return (
+    return (
     <div>
       <h1>Mon Riftbound Binder</h1>
       <Filters
@@ -73,6 +74,7 @@ function App() {
         owned={owned} setOwned={setOwned}
         onReset={handleReset}
       />
+      <Progress cards={cards} />
       <CardGrid
         cards={filteredCards}
         onToggleOwned={toggleOwned}
