@@ -1,0 +1,47 @@
+[
+  {
+    "id": "jinx-001",
+    "name": "Jinx",
+    "set": "Origins",
+    "rarity": "Rare",
+    "owned": false,
+    "quantity": 0,
+    "image": "https://placehold.co/200x280?text=Jinx"
+  },
+  {
+    "id": "vi-001",
+    "name": "Vi",
+    "set": "Origins",
+    "rarity": "Common",
+    "owned": false,
+    "quantity": 0,
+    "image": "https://placehold.co/200x280?text=Vi"
+  },
+  {
+    "id": "caitlyn-001",
+    "name": "Caitlyn",
+    "set": "Origins",
+    "rarity": "Epic",
+    "owned": false,
+    "quantity": 0,
+    "image": "https://placehold.co/200x280?text=Caitlyn"
+  },
+  {
+    "id": "ekko-001",
+    "name": "Ekko",
+    "set": "Rebellion",
+    "rarity": "Rare",
+    "owned": false,
+    "quantity": 0,
+    "image": "https://placehold.co/200x280?text=Ekko"
+  },
+  {
+    "id": "heimerdinger-001",
+    "name": "Heimerdinger",
+    "set": "Rebellion",
+    "rarity": "Legendary",
+    "owned": false,
+    "quantity": 0,
+    "image": "https://placehold.co/200x280?text=Heimerdinger"
+  }
+]
