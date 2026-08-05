@@ -135,6 +135,7 @@ header h1 {
 }
 
 .home {
+  position: relative;
   text-align: center;
   padding-top: 2rem;
 }
@@ -186,4 +187,17 @@ header h1 {
 
 .back-link:hover {
   color: #f0f0f0;
+}
+
+.logout-button {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #3a3b45;
+  background-color: #1e1f27;
+  color: #f0f0f0;
+  cursor: pointer;
+  font-size: 0.85rem;
 }

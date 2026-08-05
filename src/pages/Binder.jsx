@@ -11,7 +11,13 @@ function Binder({ title, cardsData, storageKey }) {
 
     return cardsData.map(card => {
       const existing = savedCards.find(c => c.id === card.id);
-      return existing ? existing : card;
+      return existing
+  ? {
+      ...card,
+      owned: existing.owned ?? false,
+      quantity: existing.quantity ?? 0,
+    }
+  : card;
     });
   });
 

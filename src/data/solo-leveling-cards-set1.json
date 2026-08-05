@@ -1,11 +1,920 @@
 [
   {
-    "id": "Org-001",
-    "name": "Blazing Scorcher",
-    "set": "Origins",
-    "rarity": "Common",
+    "id": "SL1E-001",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
     "owned": false,
     "quantity": 0,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652771_in_1000x1000.jpg"
+    "image": "/img/sl1e/SL1E-001.png"
+  },
+  {
+    "id": "SL1E-002",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-001.png"
+  },
+  {
+    "id": "SL1E-003",
+    "name": "Go Gunhee",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-003.png"
+  },
+  {
+    "id": "SL1E-004",
+    "name": "Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-004.png"
+  },
+  {
+    "id": "SL1E-005",
+    "name": "Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-005.png"
+  },
+  {
+    "id": "SL1E-006",
+    "name": "Yoo Jinho",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-006.png"
+  },
+  {
+    "id": "SL1E-007",
+    "name": "Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-007.png"
+  },
+  {
+    "id": "SL1E-008",
+    "name": "Baek Yoonho",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-008.png"
+  },
+  {
+    "id": "SL1E-009",
+    "name": "Song Chiyul",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-009.png"
+  },
+  {
+    "id": "SL1E-010",
+    "name": "Sung Jinah",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-010.png"
+  },
+  {
+    "id": "SL1E-011",
+    "name": "Kang Taeshik",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-011.png"
+  },
+  {
+    "id": "SL1E-012",
+    "name": "Park Kyung-Hye",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-012.png"
+  },
+  {
+    "id": "SL1E-013",
+    "name": "Lee Joohee",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-013.png"
+  },
+  {
+    "id": "SL1E-014",
+    "name": "Kyuwhan",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-014.png"
+  },
+  {
+    "id": "SL1E-015",
+    "name": "Jinsuk",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-015.png"
+  },
+  {
+    "id": "SL1E-016",
+    "name": "Hwang Dongsuk",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-016.png"
+  },
+  {
+    "id": "SL1E-017",
+    "name": "Park Heejin",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-017.png"
+  },
+  {
+    "id": "SL1E-018",
+    "name": "Gina",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-018.png"
+  },
+  {
+    "id": "SL1E-019",
+    "name": "Joontae",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-019.png"
+  },
+  {
+    "id": "SL1E-020",
+    "name": "Laura",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-020.png"
+  },
+  {
+    "id": "SL1E-021",
+    "name": "Hwang Dongsoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-021.png"
+  },
+  {
+    "id": "SL1E-022",
+    "name": "Ahn Sangmin",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-022.png"
+  },
+  {
+    "id": "SL1E-023",
+    "name": "Hyun Kichul",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-023.png"
+  },
+  {
+    "id": "SL1E-024",
+    "name": "Yoo Jinsung",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-024.png"
+  },
+  {
+    "id": "SL1E-025",
+    "name": "Han Song-Yi",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-025.png"
+  },
+  {
+    "id": "SL1E-026",
+    "name": "Eunseok",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-026.png"
+  },
+  {
+    "id": "SL1E-027",
+    "name": "Min Byung-Gu",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-027.png"
+  },
+  {
+    "id": "SL1E-028",
+    "name": "Goblin",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-028.png"
+  },
+  {
+    "id": "SL1E-029",
+    "name": "Werewolf",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-029.png"
+  },
+  {
+    "id": "SL1E-030",
+    "name": "Cartenon Statue",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-030.png"
+  },
+  {
+    "id": "SL1E-031",
+    "name": "Poison-Toothed Giant Desert Centipede",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-031.png"
+  },
+  {
+    "id": "SL1E-032",
+    "name": "Steel-Fenged Lycan",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-032.png"
+  },
+  {
+    "id": "SL1E-033",
+    "name": "King of the Swamp, Blue Venom-Fanged Kasaka",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-033.png"
+  },
+  {
+    "id": "SL1E-034",
+    "name": "Class D Golem",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-034.png"
+  },
+  {
+    "id": "SL1E-035",
+    "name": "Spider Monster",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-035.png"
+  },
+  {
+    "id": "SL1E-036",
+    "name": "Spider Monster Boss",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-036.png"
+  },
+  {
+    "id": "SL1E-037",
+    "name": "Hell's Gatekeeper Cerberus",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-037.png"
+  },
+  {
+    "id": "SL1E-038",
+    "name": "Hob Goblin",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-038.png"
+  },
+  {
+    "id": "SL1E-039",
+    "name": "Knight, Mage, Archer, Assassin",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-039.png"
+  },
+  {
+    "id": "SL1E-040",
+    "name": "Knight Commander Igris the Red",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-040.png"
+  },
+  {
+    "id": "SL1E-041",
+    "name": "Shadow Soldier",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-041.png"
+  },
+  {
+    "id": "SL1E-042",
+    "name": "Knight Commander Shadow Igris the Red",
+    "set": "Solo Leveling 1E",
+    "rarity": "C",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-042.png"
+  },
+  {
+    "id": "SL1E-043",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-043.png"
+  },
+  {
+    "id": "SL1E-044",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-044.png"
+  },
+  {
+    "id": "SL1E-045",
+    "name": "Baek Yoonho",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-045.png"
+  },
+  {
+    "id": "SL1E-046",
+    "name": "Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-046.png"
+  },
+  {
+    "id": "SL1E-047",
+    "name": "Go Gunhee",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-047.png"
+  },
+  {
+    "id": "SL1E-048",
+    "name": "Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-048.png"
+  },
+  {
+    "id": "SL1E-049",
+    "name": "Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-049.png"
+  },
+  {
+    "id": "SL1E-050",
+    "name": "Yoo Jinho",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-050.png"
+  },
+  {
+    "id": "SL1E-051",
+    "name": "Song Chiyul",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-051.png"
+  },
+  {
+    "id": "SL1E-052",
+    "name": "Sung Jinah",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-052.png"
+  },
+  {
+    "id": "SL1E-053",
+    "name": "Kang Taeshik",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-053.png"
+  },
+  {
+    "id": "SL1E-054",
+    "name": "Park Kyung-Hye",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-054.png"
+  },
+  {
+    "id": "SL1E-055",
+    "name": "Lee Joohee",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-055.png"
+  },
+  {
+    "id": "SL1E-056",
+    "name": "Kyuwhan",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-056.png"
+  },
+  {
+    "id": "SL1E-057",
+    "name": "Jinsuk",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-057.png"
+  },
+  {
+    "id": "SL1E-058",
+    "name": "Hwang Dongsuk",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-058.png"
+  },
+  {
+    "id": "SL1E-059",
+    "name": "Park Heejin",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-059.png"
+  },
+  {
+    "id": "SL1E-060",
+    "name": "Gina",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-060.png"
+  },
+  {
+    "id": "SL1E-061",
+    "name": "Joontae",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-061.png"
+  },
+  {
+    "id": "SL1E-062",
+    "name": "Laura",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-062.png"
+  },
+  {
+    "id": "SL1E-063",
+    "name": "Hwang Dongsoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-063.png"
+  },
+  {
+    "id": "SL1E-064",
+    "name": "Ahn Sangmin",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-064.png"
+  },
+  {
+    "id": "SL1E-065",
+    "name": "Hyun Kichul",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-065.png"
+  },
+  {
+    "id": "SL1E-066",
+    "name": "Yoo Jinsung",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-066.png"
+  },
+  {
+    "id": "SL1E-067",
+    "name": "Han Song-Yi",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-067.png"
+  },
+  {
+    "id": "SL1E-068",
+    "name": "Eunseok",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-068.png"
+  },
+  {
+    "id": "SL1E-069",
+    "name": "Min Byung-Gu",
+    "set": "Solo Leveling 1E",
+    "rarity": "R",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-069.png"
+  },
+  {
+    "id": "SL1E-070",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-070.png"
+  },
+  {
+    "id": "SL1E-071",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-071.png"
+  },
+  {
+    "id": "SL1E-072",
+    "name": "Yoo Jinho",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-072.png"
+  },
+  {
+    "id": "SL1E-073",
+    "name": "Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-073.png"
+  },
+  {
+    "id": "SL1E-074",
+    "name": "Baek Yoonho",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-074.png"
+  },
+  {
+    "id": "SL1E-075",
+    "name": "Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-075.png"
+  },
+  {
+    "id": "SL1E-076",
+    "name": "Go Gunhee",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-076.png"
+  },
+  {
+    "id": "SL1E-077",
+    "name": "Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-077.png"
+  },
+  {
+    "id": "SL1E-078",
+    "name": "Sung Jinwoo, Yoo Jinho",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-078.png"
+  },
+  {
+    "id": "SL1E-079",
+    "name": "Cha Hae-In, Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-079.png"
+  },
+  {
+    "id": "SL1E-080",
+    "name": "Baek Yoonho, Go Gunhee, Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-080.png"
+  },
+  {
+    "id": "SL1E-081",
+    "name": "Cha Hae-In, Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-081.png"
+  },
+  {
+    "id": "SL1E-082",
+    "name": "Go Gunhee, Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-082.png"
+  },
+  {
+    "id": "SL1E-083",
+    "name": "Sung Jinwoo, Yoo Jinho, Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "SR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-083.png"
+  },
+  {
+    "id": "SL1E-084",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-084.png"
+  },
+  {
+    "id": "SL1E-085",
+    "name": "Yoo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-085.png"
+  },
+  {
+    "id": "SL1E-086",
+    "name": "Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-086.png"
+  },
+  {
+    "id": "SL1E-087",
+    "name": "Baek Yoonho",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-087.png"
+  },
+  {
+    "id": "SL1E-088",
+    "name": "Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-088.png"
+  },
+  {
+    "id": "SL1E-089",
+    "name": "Go Gunhee",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-089.png"
+  },
+  {
+    "id": "SL1E-090",
+    "name": "Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "UR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-090.png"
+  },
+  {
+    "id": "SL1E-091",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "HR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-091.png"
+  },
+  {
+    "id": "SL1E-092",
+    "name": "Igris",
+    "set": "Solo Leveling 1E",
+    "rarity": "HR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-092.png"
+  },
+  {
+    "id": "SL1E-093",
+    "name": "Solo Leveling",
+    "set": "Solo Leveling 1E",
+    "rarity": "HR",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-093.png"
+  },
+  {
+    "id": "SL1E-PM01",
+    "name": "Go Gunhee",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM01.png"
+  },
+  {
+    "id": "SL1E-PM02",
+    "name": "Baek Yoonho",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM02.png"
+  },
+  {
+    "id": "SL1E-PM03",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM03.png"
+  },
+  {
+    "id": "SL1E-PM04",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM04.png"
+  },
+  {
+    "id": "SL1E-PM05",
+    "name": "Sung Jinwoo",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM05.png"
+  },
+  {
+    "id": "SL1E-PM06",
+    "name": "Woo Jinchul",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM06.png"
+  },
+  {
+    "id": "SL1E-PM07",
+    "name": "Yoo Jinho",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM07.png"
+  },
+  {
+    "id": "SL1E-PM08",
+    "name": "Cha Hae-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM08.png"
+  },
+  {
+    "id": "SL1E-PM09",
+    "name": "Choi Jong-In",
+    "set": "Solo Leveling 1E",
+    "rarity": "PM",
+    "owned": false,
+    "quantity": 0,
+    "image": "/img/sl1e/SL1E-PM09.png"
   }
 ]

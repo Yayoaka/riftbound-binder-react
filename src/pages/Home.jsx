@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { supabase } from "../supabaseClient";
 
 const licenses = [
   {
@@ -16,8 +17,14 @@ const licenses = [
 ];
 
 function Home() {
+  async function handleLogout() {
+    await supabase.auth.signOut();
+  }
+
   return (
     <div className="home">
+      <button className="logout-button" onClick={handleLogout}>Se déconnecter</button>
+
       <h1>Mes Binders</h1>
       <p className="home-subtitle">Choisis une licence pour accéder à ta collection</p>
 
