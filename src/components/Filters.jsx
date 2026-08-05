@@ -1,4 +1,12 @@
-function Filters({ search, setSearch, set, setSet, rarity, setRarity, owned, setOwned, onReset }) {
+function Filters({
+  search, setSearch,
+  set, setSet,
+  rarity, setRarity,
+  owned, setOwned,
+  onReset,
+  availableSets,
+  availableRarities
+}) {
   return (
     <div className="filters">
       <input
@@ -10,16 +18,16 @@ function Filters({ search, setSearch, set, setSet, rarity, setRarity, owned, set
 
       <select value={set} onChange={(e) => setSet(e.target.value)}>
         <option value="">Toutes les extensions</option>
-        <option value="Origins">Origins</option>
-        <option value="Rebellion">Rebellion</option>
+        {availableSets.map(s => (
+          <option key={s} value={s}>{s}</option>
+        ))}
       </select>
 
       <select value={rarity} onChange={(e) => setRarity(e.target.value)}>
         <option value="">Toutes les raretés</option>
-        <option value="Common">Common</option>
-        <option value="Rare">Rare</option>
-        <option value="Epic">Epic</option>
-        <option value="Legendary">Legendary</option>
+        {availableRarities.map(r => (
+          <option key={r} value={r}>{r}</option>
+        ))}
       </select>
 
       <select value={owned} onChange={(e) => setOwned(e.target.value)}>
