@@ -3,36 +3,66 @@ import { Link } from "react-router-dom";
 import CardGrid from "../components/CardGrid";
 import Filters from "../components/Filters";
 import Progress from "../components/Progress";
+import { supabase } from "../supabaseClient";
+import { useAuth } from "../context/useAuth";
 
 function Binder({ title, cardsData, storageKey }) {
-  const [cards, setCards] = useState(() => {
-    const saved = localStorage.getItem(storageKey);
-    const savedCards = saved ? JSON.parse(saved) : [];
+  const { user } = useAuth();
+  const [cards, setCards] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-    return cardsData.map(card => {
-      const existing = savedCards.find(c => c.id === card.id);
-      return existing
-  ? {
-      ...card,
-      owned: existing.owned ?? false,
-      quantity: existing.quantity ?? 0,
+  useEffect(() => {
+    if (!user) return;
+
+    async function loadCollection() {
+      const { data } = await supabase
+        .from("collections")
+        .select("cards")
+        .eq("user_id", user.id)
+        .eq("storage_key", storageKey)
+        .maybeSingle();
+
+      let baseCards = [];
+
+      if (data) {
+        baseCards = data.cards;
+      } else {
+        const oldLocal = localStorage.getItem(storageKey);
+        baseCards = oldLocal ? JSON.parse(oldLocal) : [];
+      }
+
+      const merged = cardsData.map(card => {
+        const existing = baseCards.find(c => c.id === card.id);
+        return existing ? existing : card;
+      });
+
+      setCards(merged);
+      setLoading(false);
+
+      await supabase.from("collections").upsert(
+        { user_id: user.id, storage_key: storageKey, cards: merged },
+        { onConflict: "user_id,storage_key" }
+      );
     }
-  : card;
-    });
-  });
+
+    loadCollection();
+  }, [user, storageKey, cardsData]);
+
+  async function saveToSupabase(updatedCards) {
+    await supabase.from("collections").upsert(
+      { user_id: user.id, storage_key: storageKey, cards: updatedCards },
+      { onConflict: "user_id,storage_key" }
+    );
+  }
 
   const [search, setSearch] = useState("");
   const [set, setSet] = useState("");
   const [rarity, setRarity] = useState("");
   const [owned, setOwned] = useState("");
 
-  useEffect(() => {
-    localStorage.setItem(storageKey, JSON.stringify(cards));
-  }, [cards, storageKey]);
-
   function toggleOwned(id, isOwned) {
-    setCards(prevCards =>
-      prevCards.map(card => {
+    setCards(prevCards => {
+      const updated = prevCards.map(card => {
         if (card.id !== id) return card;
 
         let quantity = card.quantity;
@@ -40,19 +70,25 @@ function Binder({ title, cardsData, storageKey }) {
         if (!isOwned) quantity = 0;
 
         return { ...card, owned: isOwned, quantity };
-      })
-    );
+      });
+
+      saveToSupabase(updated);
+      return updated;
+    });
   }
 
   function changeQuantity(id, delta) {
-    setCards(prevCards =>
-      prevCards.map(card => {
+    setCards(prevCards => {
+      const updated = prevCards.map(card => {
         if (card.id !== id) return card;
 
         const quantity = Math.max(0, card.quantity + delta);
         return { ...card, quantity, owned: quantity > 0 };
-      })
-    );
+      });
+
+      saveToSupabase(updated);
+      return updated;
+    });
   }
 
   const availableSets = [...new Set(cardsData.map(card => card.set))];
@@ -76,6 +112,10 @@ function Binder({ title, cardsData, storageKey }) {
     setSet("");
     setRarity("");
     setOwned("");
+  }
+
+  if (loading) {
+    return <p>Chargement de ta collection...</p>;
   }
 
   return (
