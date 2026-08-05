@@ -2,13 +2,14 @@ function Card({ card, onToggleOwned, onChangeQuantity }) {
   return (
     <div className="card">
       <img
-        src={card.image}
-        alt={card.name}
-        onError={(e) => {
-          e.target.onerror = null;
-          e.target.src = "https://placehold.co/200x280?text=?";
-        }}
-      />
+  src={card.image}
+  alt={card.name}
+  loading="lazy"
+  onError={(e) => {
+    e.target.onerror = null;
+    e.target.src = "https://placehold.co/200x280?text=?";
+  }}
+/>
       <h2 className="card-name">{card.name}</h2>
       <p className="card-rarity">{card.rarity}</p>
       <label>

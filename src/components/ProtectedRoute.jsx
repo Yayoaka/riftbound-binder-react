@@ -5,7 +5,7 @@ function ProtectedRoute({ children }) {
   const { user, loading } = useAuth();
 
   if (loading) {
-    return <p>Chargement...</p>;
+    return <p className="loading-screen">Chargement...</p>;
   }
 
   if (!user) {

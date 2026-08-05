@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import ScrollToTop from "../components/ScrollToTop";
 import CardGrid from "../components/CardGrid";
 import Filters from "../components/Filters";
 import Progress from "../components/Progress";
@@ -115,7 +116,7 @@ function Binder({ title, cardsData, storageKey }) {
   }
 
   if (loading) {
-    return <p>Chargement de ta collection...</p>;
+    return <p className="loading-screen">Chargement de ta collection...</p>;
   }
 
   return (
@@ -137,6 +138,7 @@ function Binder({ title, cardsData, storageKey }) {
         onToggleOwned={toggleOwned}
         onChangeQuantity={changeQuantity}
       />
+      <ScrollToTop />
     </div>
   );
 }

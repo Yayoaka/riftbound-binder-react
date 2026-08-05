@@ -201,3 +201,32 @@ header h1 {
   cursor: pointer;
   font-size: 0.85rem;
 }
+
+.loading-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  color: #b8b9c2;
+  font-size: 1rem;
+}
+
+.scroll-top-button {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #3a3b45;
+  background-color: #1e1f27;
+  color: #f0f0f0;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 100;
+}
+
+.scroll-top-button:hover {
+  background-color: #2a2b35;
+}
