@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import ScrollToTop from "../components/ScrollToTop";
 import CardGrid from "../components/CardGrid";
 import Filters from "../components/Filters";
 import Progress from "../components/Progress";
+import ScrollToTop from "../components/ScrollToTop";
 import { supabase } from "../supabaseClient";
 import { useAuth } from "../context/useAuth";
 
@@ -11,6 +11,12 @@ function Binder({ title, cardsData, storageKey }) {
   const { user } = useAuth();
   const [cards, setCards] = useState([]);
   const [loading, setLoading] = useState(true);
+
+  const [search, setSearch] = useState("");
+  const [set, setSet] = useState("");
+  const [rarity, setRarity] = useState("");
+  const [owned, setOwned] = useState("");
+  const [visibleCount, setVisibleCount] = useState(60);
 
   useEffect(() => {
     if (!user) return;
@@ -34,7 +40,9 @@ function Binder({ title, cardsData, storageKey }) {
 
       const merged = cardsData.map(card => {
         const existing = baseCards.find(c => c.id === card.id);
-        return existing ? existing : card;
+        return existing
+          ? { ...card, owned: existing.owned, quantity: existing.quantity }
+          : card;
       });
 
       setCards(merged);
@@ -49,17 +57,20 @@ function Binder({ title, cardsData, storageKey }) {
     loadCollection();
   }, [user, storageKey, cardsData]);
 
+  const filterKey = `${search}|${set}|${rarity}|${owned}`;
+  const [prevFilterKey, setPrevFilterKey] = useState(filterKey);
+
+  if (filterKey !== prevFilterKey) {
+    setPrevFilterKey(filterKey);
+    setVisibleCount(60);
+  }
+
   async function saveToSupabase(updatedCards) {
     await supabase.from("collections").upsert(
       { user_id: user.id, storage_key: storageKey, cards: updatedCards },
       { onConflict: "user_id,storage_key" }
     );
   }
-
-  const [search, setSearch] = useState("");
-  const [set, setSet] = useState("");
-  const [rarity, setRarity] = useState("");
-  const [owned, setOwned] = useState("");
 
   function toggleOwned(id, isOwned) {
     setCards(prevCards => {
@@ -108,6 +119,8 @@ function Binder({ title, cardsData, storageKey }) {
     return matchesSearch && matchesSet && matchesRarity && matchesOwned;
   });
 
+  const cardsToShow = filteredCards.slice(0, visibleCount);
+
   function handleReset() {
     setSearch("");
     setSet("");
@@ -134,10 +147,20 @@ function Binder({ title, cardsData, storageKey }) {
       />
       <Progress cards={cards} />
       <CardGrid
-        cards={filteredCards}
+        cards={cardsToShow}
         onToggleOwned={toggleOwned}
         onChangeQuantity={changeQuantity}
       />
+
+      {visibleCount < filteredCards.length && (
+        <button
+          className="load-more-button"
+          onClick={() => setVisibleCount(v => v + 60)}
+        >
+          Charger plus ({filteredCards.length - visibleCount} restantes)
+        </button>
+      )}
+
       <ScrollToTop />
     </div>
   );

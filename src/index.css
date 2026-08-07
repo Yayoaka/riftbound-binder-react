@@ -230,3 +230,19 @@ header h1 {
 .scroll-top-button:hover {
   background-color: #2a2b35;
 }
+
+.load-more-button {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #3a3b45;
+  background-color: #1e1f27;
+  color: #f0f0f0;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.load-more-button:hover {
+  background-color: #2a2b35;
+}
