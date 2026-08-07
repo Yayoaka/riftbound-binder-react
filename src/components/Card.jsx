@@ -1,15 +1,18 @@
-function Card({ card, onToggleOwned, onChangeQuantity }) {
+function Card({ card, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVariant }) {
+  const canBeFoil =
+    hasFoilVariant && (card.rarity === "Common" || card.rarity === "Uncommon");
+
   return (
     <div className="card">
       <img
-  src={card.image}
-  alt={card.name}
-  loading="lazy"
-  onError={(e) => {
-    e.target.onerror = null;
-    e.target.src = "https://placehold.co/200x280?text=?";
-  }}
-/>
+        src={card.image}
+        alt={card.name}
+        loading="lazy"
+        onError={(e) => {
+          e.target.onerror = null;
+          e.target.src = "https://placehold.co/200x280?text=?";
+        }}
+      />
       <h2 className="card-name">{card.name}</h2>
       <p className="card-rarity">{card.rarity}</p>
       <label>
@@ -20,6 +23,18 @@ function Card({ card, onToggleOwned, onChangeQuantity }) {
         />
         Possédée
       </label>
+
+      {canBeFoil && (
+        <label className="foil-label">
+          <input
+            type="checkbox"
+            checked={card.foil ?? false}
+            onChange={(e) => onToggleFoil(card.id, e.target.checked)}
+          />
+          Foil ✨
+        </label>
+      )}
+
       <div className="quantity-controls">
         <button onClick={() => onChangeQuantity(card.id, -1)}>-</button>
         <span className="qty-value">{card.quantity}</span>

@@ -7,7 +7,7 @@ import ScrollToTop from "../components/ScrollToTop";
 import { supabase } from "../supabaseClient";
 import { useAuth } from "../context/useAuth";
 
-function Binder({ title, cardsData, storageKey }) {
+function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
   const { user } = useAuth();
   const [cards, setCards] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -41,8 +41,13 @@ function Binder({ title, cardsData, storageKey }) {
       const merged = cardsData.map(card => {
         const existing = baseCards.find(c => c.id === card.id);
         return existing
-          ? { ...card, owned: existing.owned, quantity: existing.quantity }
-          : card;
+          ? {
+              ...card,
+              owned: existing.owned,
+              quantity: existing.quantity,
+              foil: existing.foil ?? false,
+            }
+          : { ...card, foil: card.foil ?? false };
       });
 
       setCards(merged);
@@ -103,6 +108,18 @@ function Binder({ title, cardsData, storageKey }) {
     });
   }
 
+  function toggleFoil(id, isFoil) {
+    setCards(prevCards => {
+      const updated = prevCards.map(card => {
+        if (card.id !== id) return card;
+        return { ...card, foil: isFoil };
+      });
+
+      saveToSupabase(updated);
+      return updated;
+    });
+  }
+
   const availableSets = [...new Set(cardsData.map(card => card.set))];
   const availableRarities = [...new Set(cardsData.map(card => card.rarity))];
 
@@ -150,6 +167,8 @@ function Binder({ title, cardsData, storageKey }) {
         cards={cardsToShow}
         onToggleOwned={toggleOwned}
         onChangeQuantity={changeQuantity}
+        onToggleFoil={toggleFoil}
+        hasFoilVariant={hasFoilVariant}
       />
 
       {visibleCount < filteredCards.length && (

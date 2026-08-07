@@ -246,3 +246,8 @@ header h1 {
 .load-more-button:hover {
   background-color: #2a2b35;
 }
+
+.foil-label {
+  color: #c084fc;
+  font-weight: 500;
+}

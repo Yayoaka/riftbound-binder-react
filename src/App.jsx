@@ -35,21 +35,30 @@ function App() {
           }
         />
         <Route
-          path="/riftbound"
-          element={
-            <ProtectedRoute>
-              <Binder title="Riftbound Binder" cardsData={riftboundCards} storageKey="riftbound-collection" />
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="/solo-leveling"
-          element={
-            <ProtectedRoute>
-              <Binder title="Solo Leveling Binder" cardsData={soloLevelingCards} storageKey="solo-leveling-collection" />
-            </ProtectedRoute>
-          }
-        />
+  path="/riftbound"
+  element={
+    <ProtectedRoute>
+      <Binder
+        title="Riftbound Binder"
+        cardsData={riftboundCards}
+        storageKey="riftbound-collection"
+        hasFoilVariant={true}
+      />
+    </ProtectedRoute>
+  }
+/>
+<Route
+  path="/solo-leveling"
+  element={
+    <ProtectedRoute>
+      <Binder
+        title="Solo Leveling Binder"
+        cardsData={soloLevelingCards}
+        storageKey="solo-leveling-collection"
+      />
+    </ProtectedRoute>
+  }
+/>
       </Routes>
     </BrowserRouter>
   );
