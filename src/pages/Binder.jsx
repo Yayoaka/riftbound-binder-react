@@ -8,6 +8,8 @@ import CardDetailModal from "../components/CardDetailModal";
 import { supabase } from "../supabaseClient";
 import { useAuth } from "../context/useAuth";
 
+const RARITY_ORDER = ["Commune", "Peu commune", "Rare", "Épique", "Showcase"];
+
 function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
   const { user } = useAuth();
   const [cards, setCards] = useState([]);
@@ -18,6 +20,8 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
   const [set, setSet] = useState("");
   const [rarity, setRarity] = useState("");
   const [owned, setOwned] = useState("");
+  const [type, setType] = useState("");
+  const [domain, setDomain] = useState("");
   const [visibleCount, setVisibleCount] = useState(60);
 
   useEffect(() => {
@@ -64,7 +68,7 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     loadCollection();
   }, [user, storageKey, cardsData]);
 
-  const filterKey = `${search}|${set}|${rarity}|${owned}`;
+  const filterKey = `${search}|${set}|${rarity}|${owned}|${type}|${domain}`;
   const [prevFilterKey, setPrevFilterKey] = useState(filterKey);
 
   if (filterKey !== prevFilterKey) {
@@ -122,29 +126,38 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     });
   }
 
-  const SET_ORDER = ["Origines", "Armes spirituelles", "Déchaînement"];
-
-  const availableSets = [...new Set(cardsData.map(card => card.set))].sort(
-    (a, b) => SET_ORDER.indexOf(a) - SET_ORDER.indexOf(b)
-  );
-
-  const RARITY_ORDER = ["Commune", "Peu commune", "Rare", "Épique", "Showcase"];
+  const availableSets = [...new Set(cardsData.map(card => card.set))];
 
   const availableRarities = [...new Set(cardsData.map(card => card.rarity))].sort(
     (a, b) => RARITY_ORDER.indexOf(a) - RARITY_ORDER.indexOf(b)
   );
 
+  const availableTypes = [...new Set(cardsData.map(card => card.type).filter(Boolean))];
+
+  const availableDomains = [
+    ...new Set(cardsData.flatMap(card => card.domains ?? [])),
+  ];
+
   const filteredCards = cards.filter(card => {
     const matchesSearch = card.name.toLowerCase().includes(search.toLowerCase());
     const matchesSet = set === "" || card.set === set;
     const matchesRarity = rarity === "" || card.rarity === rarity;
+    const matchesType = type === "" || card.type === type;
+    const matchesDomain = domain === "" || (card.domains ?? []).includes(domain);
 
     const matchesOwned =
       owned === "" ||
       (owned === "owned" && card.owned) ||
       (owned === "missing" && !card.owned);
 
-    return matchesSearch && matchesSet && matchesRarity && matchesOwned;
+    return (
+      matchesSearch &&
+      matchesSet &&
+      matchesRarity &&
+      matchesOwned &&
+      matchesType &&
+      matchesDomain
+    );
   });
 
   const cardsToShow = filteredCards.slice(0, visibleCount);
@@ -154,6 +167,8 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     setSet("");
     setRarity("");
     setOwned("");
+    setType("");
+    setDomain("");
   }
 
   if (loading) {
@@ -169,9 +184,13 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
         set={set} setSet={setSet}
         rarity={rarity} setRarity={setRarity}
         owned={owned} setOwned={setOwned}
+        type={type} setType={setType}
+        domain={domain} setDomain={setDomain}
         onReset={handleReset}
         availableSets={availableSets}
         availableRarities={availableRarities}
+        availableTypes={availableTypes}
+        availableDomains={availableDomains}
       />
       <Progress cards={cards} />
       <CardGrid

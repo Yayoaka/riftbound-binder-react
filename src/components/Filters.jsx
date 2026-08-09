@@ -3,9 +3,13 @@ function Filters({
   set, setSet,
   rarity, setRarity,
   owned, setOwned,
+  type, setType,
+  domain, setDomain,
   onReset,
   availableSets,
-  availableRarities
+  availableRarities,
+  availableTypes,
+  availableDomains,
 }) {
   return (
     <div className="filters">
@@ -29,6 +33,24 @@ function Filters({
           <option key={r} value={r}>{r}</option>
         ))}
       </select>
+
+      {availableTypes && availableTypes.length > 0 && (
+        <select value={type} onChange={(e) => setType(e.target.value)}>
+          <option value="">Tous les types</option>
+          {availableTypes.map(t => (
+            <option key={t} value={t}>{t}</option>
+          ))}
+        </select>
+      )}
+
+      {availableDomains && availableDomains.length > 0 && (
+        <select value={domain} onChange={(e) => setDomain(e.target.value)}>
+          <option value="">Tous les domaines</option>
+          {availableDomains.map(d => (
+            <option key={d} value={d}>{d}</option>
+          ))}
+        </select>
+      )}
 
       <select value={owned} onChange={(e) => setOwned(e.target.value)}>
         <option value="">Toutes</option>
