@@ -5,16 +5,14 @@ import Binder from "./pages/Binder";
 import ProtectedRoute from "./components/ProtectedRoute";
 import riftboundOrigine from "./data/riftbound-cards-origine.json";
 import riftboundArmesSpirituelles from "./data/riftbound-cards-armes_spirituelles.json";
-import riftboundDechainement from "./data/riftbound-cards-dechainement.json";
-import riftboundVendetta from "./data/riftbound-cards-vendetta.json";
+//import riftboundDechainement from "./data/riftbound-cards-dechainement.json";
+//import riftboundVendetta from "./data/riftbound-cards-vendetta.json";
 import soloLevelingSet1 from "./data/solo-leveling-cards-set1.json";
 import soloLevelingSet2 from "./data/solo-leveling-cards-set2.json";
 
 const riftboundCards = [
   ...riftboundOrigine,
   ...riftboundArmesSpirituelles,
-  ...riftboundDechainement,
-  ...riftboundVendetta,
 ];
 const soloLevelingCards = [
   ...soloLevelingSet1,

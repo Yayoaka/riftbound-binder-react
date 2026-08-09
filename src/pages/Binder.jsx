@@ -4,6 +4,7 @@ import CardGrid from "../components/CardGrid";
 import Filters from "../components/Filters";
 import Progress from "../components/Progress";
 import ScrollToTop from "../components/ScrollToTop";
+import CardDetailModal from "../components/CardDetailModal";
 import { supabase } from "../supabaseClient";
 import { useAuth } from "../context/useAuth";
 
@@ -11,6 +12,7 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
   const { user } = useAuth();
   const [cards, setCards] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [selectedCard, setSelectedCard] = useState(null);
 
   const [search, setSearch] = useState("");
   const [set, setSet] = useState("");
@@ -120,8 +122,17 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     });
   }
 
-  const availableSets = [...new Set(cardsData.map(card => card.set))];
-  const availableRarities = [...new Set(cardsData.map(card => card.rarity))];
+  const SET_ORDER = ["Origines", "Armes spirituelles", "Déchaînement"];
+
+  const availableSets = [...new Set(cardsData.map(card => card.set))].sort(
+    (a, b) => SET_ORDER.indexOf(a) - SET_ORDER.indexOf(b)
+  );
+
+  const RARITY_ORDER = ["Commune", "Peu commune", "Rare", "Épique", "Showcase"];
+
+  const availableRarities = [...new Set(cardsData.map(card => card.rarity))].sort(
+    (a, b) => RARITY_ORDER.indexOf(a) - RARITY_ORDER.indexOf(b)
+  );
 
   const filteredCards = cards.filter(card => {
     const matchesSearch = card.name.toLowerCase().includes(search.toLowerCase());
@@ -169,6 +180,7 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
         onChangeQuantity={changeQuantity}
         onToggleFoil={toggleFoil}
         hasFoilVariant={hasFoilVariant}
+        onCardClick={setSelectedCard}
       />
 
       {visibleCount < filteredCards.length && (
@@ -179,6 +191,8 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
           Charger plus ({filteredCards.length - visibleCount} restantes)
         </button>
       )}
+
+      <CardDetailModal card={selectedCard} onClose={() => setSelectedCard(null)} />
 
       <ScrollToTop />
     </div>

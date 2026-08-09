@@ -1,6 +1,6 @@
-function Card({ card, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVariant }) {
+function Card({ card, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVariant, onCardClick }) {
   const canBeFoil =
-    hasFoilVariant && (card.rarity === "Common" || card.rarity === "Uncommon");
+    hasFoilVariant && (card.rarity === "Commune" || card.rarity === "Peu commune");
 
   return (
     <div className="card">
@@ -8,6 +8,8 @@ function Card({ card, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVari
         src={card.image}
         alt={card.name}
         loading="lazy"
+        className="card-image"
+        onClick={() => onCardClick(card)}
         onError={(e) => {
           e.target.onerror = null;
           e.target.src = "https://placehold.co/200x280?text=?";
