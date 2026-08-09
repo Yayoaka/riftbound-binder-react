@@ -361,3 +361,29 @@ header h1 {
   color: #b8b9c2;
   font-size: 0.8rem;
 }
+
+.card-image-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.wishlist-star {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(20, 21, 26, 0.75);
+  color: #6b6d78;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wishlist-star.active {
+  color: #ffd43b;
+}

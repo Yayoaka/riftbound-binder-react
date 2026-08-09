@@ -52,8 +52,9 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
               owned: existing.owned,
               quantity: existing.quantity,
               foil: existing.foil ?? false,
+              wishlist: existing.wishlist ?? false,
             }
-          : { ...card, foil: card.foil ?? false };
+          : { ...card, foil: card.foil ?? false, wishlist: card.wishlist ?? false };
       });
 
       setCards(merged);
@@ -126,6 +127,18 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     });
   }
 
+  function toggleWishlist(id, isWishlist) {
+    setCards(prevCards => {
+      const updated = prevCards.map(card => {
+        if (card.id !== id) return card;
+        return { ...card, wishlist: isWishlist };
+      });
+
+      saveToSupabase(updated);
+      return updated;
+    });
+  }
+
   const availableSets = [...new Set(cardsData.map(card => card.set))];
 
   const availableRarities = [...new Set(cardsData.map(card => card.rarity))].sort(
@@ -148,7 +161,8 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
     const matchesOwned =
       owned === "" ||
       (owned === "owned" && card.owned) ||
-      (owned === "missing" && !card.owned);
+      (owned === "missing" && !card.owned) ||
+      (owned === "wishlist" && card.wishlist);
 
     return (
       matchesSearch &&
@@ -198,6 +212,7 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
         onToggleOwned={toggleOwned}
         onChangeQuantity={changeQuantity}
         onToggleFoil={toggleFoil}
+        onToggleWishlist={toggleWishlist}
         hasFoilVariant={hasFoilVariant}
         onCardClick={setSelectedCard}
       />

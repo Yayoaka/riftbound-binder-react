@@ -1,20 +1,38 @@
-function Card({ card, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVariant, onCardClick }) {
+function Card({
+  card,
+  onToggleOwned,
+  onChangeQuantity,
+  onToggleFoil,
+  onToggleWishlist,
+  hasFoilVariant,
+  onCardClick,
+}) {
   const canBeFoil =
     hasFoilVariant && (card.rarity === "Commune" || card.rarity === "Peu commune");
 
   return (
     <div className="card">
-      <img
-        src={card.image}
-        alt={card.name}
-        loading="lazy"
-        className="card-image"
-        onClick={() => onCardClick(card)}
-        onError={(e) => {
-          e.target.onerror = null;
-          e.target.src = "https://placehold.co/200x280?text=?";
-        }}
-      />
+      <div className="card-image-wrapper">
+        <img
+          src={card.image}
+          alt={card.name}
+          loading="lazy"
+          className="card-image"
+          onClick={() => onCardClick(card)}
+          onError={(e) => {
+            e.target.onerror = null;
+            e.target.src = "https://placehold.co/200x280?text=?";
+          }}
+        />
+        <button
+          className={`wishlist-star ${card.wishlist ? "active" : ""}`}
+          onClick={() => onToggleWishlist(card.id, !card.wishlist)}
+          aria-label="Ajouter à la wishlist"
+        >
+          ★
+        </button>
+      </div>
+
       <h2 className="card-name">{card.name}</h2>
       <p className="card-rarity">{card.rarity}</p>
       <label>

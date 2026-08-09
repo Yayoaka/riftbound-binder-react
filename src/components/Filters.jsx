@@ -56,6 +56,7 @@ function Filters({
         <option value="">Toutes</option>
         <option value="owned">Possédées</option>
         <option value="missing">Manquantes</option>
+        <option value="wishlist">Souhaitées ⭐</option>
       </select>
 
       <button onClick={onReset}>Réinitialiser</button>

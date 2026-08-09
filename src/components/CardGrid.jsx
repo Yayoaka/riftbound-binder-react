@@ -1,6 +1,14 @@
 import Card from "./Card";
 
-function CardGrid({ cards, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoilVariant, onCardClick }) {
+function CardGrid({
+  cards,
+  onToggleOwned,
+  onChangeQuantity,
+  onToggleFoil,
+  onToggleWishlist,
+  hasFoilVariant,
+  onCardClick,
+}) {
   if (cards.length === 0) {
     return <p>Aucune carte trouvée.</p>;
   }
@@ -14,6 +22,7 @@ function CardGrid({ cards, onToggleOwned, onChangeQuantity, onToggleFoil, hasFoi
           onToggleOwned={onToggleOwned}
           onChangeQuantity={onChangeQuantity}
           onToggleFoil={onToggleFoil}
+          onToggleWishlist={onToggleWishlist}
           hasFoilVariant={hasFoilVariant}
           onCardClick={onCardClick}
         />
