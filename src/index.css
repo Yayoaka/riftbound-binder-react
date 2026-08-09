@@ -301,6 +301,9 @@ header h1 {
 
 .modal-image {
   width: 220px;
+  aspect-ratio: 5 / 7;
+  object-fit: contain;
+  background-color: #14151a;
   border-radius: 8px;
   flex-shrink: 0;
 }

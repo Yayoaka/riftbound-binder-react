@@ -2,7 +2,7 @@
   {
     "id": "SFD-001",
     "collectorNumber": "001/221",
-    "name": "Against the Odds",
+    "name": "Contre toute attente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -24,7 +24,7 @@
     "keywords": [
       "Réaction"
     ],
-    "effect": "[Réaction] (Jouez à tout moment, même avant la résolution des sorts et capacités.)\nDonnez +2 Might à une unité alliée sur un champ de bataille ce tour-ci pour chaque unité ennemie qui s'y trouve.",
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Donnez +2 [might] à une unité alliée sur un champ de bataille pour ce tour, pour chaque unité ennemie qui s'y trouve.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -33,7 +33,7 @@
   {
     "id": "SFD-002",
     "collectorNumber": "002/221",
-    "name": "Armed Assailant",
+    "name": "Assaillant armé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -59,8 +59,12 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [furie] comme coût supplémentaire pour que cette unité arrive préparée.) MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -69,7 +73,7 @@
   {
     "id": "SFD-003",
     "collectorNumber": "003/221",
-    "name": "Blood Rush",
+    "name": "Ruée sanglante",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -90,10 +94,10 @@
     "might": null,
     "keywords": [
       "Action",
-      "Repeat",
-      "Assault"
+      "Assaut",
+      "Répétition"
     ],
-    "effect": "[Action] (Jouez pendant votre tour ou lors des affrontements.)\n[Repeat] 1 (Vous pouvez payer le coût supplémentaire pour répéter l'effet de ce sort.)\nDonnez Assault 2 à une unité ce tour-ci. (+2 Might tant qu'elle attaque.)",
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [1] (Vous pouvez payer le coût supplémentaire pour répéter l'effet de ce sort.) Donnez ASSAUT 2 à une unité pour ce tour. (+2 [might] tant qu'elle attaque.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -102,7 +106,7 @@
   {
     "id": "SFD-004",
     "collectorNumber": "004/221",
-    "name": "Bushwhack",
+    "name": "Embuscade",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -128,8 +132,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Les unités alliées arrivent préparées ce tour-ci. Jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -138,7 +145,7 @@
   {
     "id": "SFD-005",
     "collectorNumber": "005/221",
-    "name": "Detonate",
+    "name": "Détonation",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -165,7 +172,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Détruisez un équipement. Son contrôleur pioche 2 cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -174,7 +181,7 @@
   {
     "id": "SFD-006",
     "collectorNumber": "006/221",
-    "name": "Eager Drakehound",
+    "name": "Dracochien impatient",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -201,7 +208,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "J'arrive préparé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -210,7 +217,7 @@
   {
     "id": "SFD-007",
     "collectorNumber": "007/221",
-    "name": "Gem Jammer",
+    "name": "Brouilleur de gemmes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -229,8 +236,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Ganking"
+    ],
+    "effect": "Lorsque vous me jouez, donnez GANKING à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -239,7 +248,7 @@
   {
     "id": "SFD-008",
     "collectorNumber": "008/221",
-    "name": "Sentinel Adept",
+    "name": "Adepte sentinelle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -258,8 +267,11 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -268,7 +280,7 @@
   {
     "id": "SFD-009",
     "collectorNumber": "009/221",
-    "name": "Serrated Dirk",
+    "name": "Dirk dentelé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -287,8 +299,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [furie] ([furie] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -297,7 +311,7 @@
   {
     "id": "SFD-010",
     "collectorNumber": "010/221",
-    "name": "Void Drone",
+    "name": "Drone du Néant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -317,7 +331,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Je coûte [2] de moins à jouer depuis n'importe quelle zone autre que votre main.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -326,7 +340,7 @@
   {
     "id": "SFD-011",
     "collectorNumber": "011/221",
-    "name": "Angle Shot",
+    "name": "Tir en angle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -345,8 +359,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Choisissez une unité et un Équipement contrôlés par le même joueur. Attachez cet Équipement à cette unité ou détachez-le. Piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -355,7 +371,7 @@
   {
     "id": "SFD-012",
     "collectorNumber": "012/221",
-    "name": "Battering Ram",
+    "name": "Bélier",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -375,7 +391,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Je coûte [1] de moins pour chaque carte que vous avez jouée ce tour-ci, jusqu'à un minimum de [1].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -384,7 +400,7 @@
   {
     "id": "SFD-013",
     "collectorNumber": "013/221",
-    "name": "Blast Corps Cadet",
+    "name": "Cadet du corps de démolition",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -404,7 +420,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez payer [1] [furie] comme coût supplémentaire pour me jouer. Lorsque vous me jouez, si vous avez payé ce coût supplémentaire, infligez 2 dégâts à une unité sur un champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -413,7 +429,7 @@
   {
     "id": "SFD-014",
     "collectorNumber": "014/221",
-    "name": "Minotaur Reckoner",
+    "name": "Réprouve minotaure",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -433,7 +449,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Les unités ne peuvent pas se déplacer vers une base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -442,7 +458,7 @@
   {
     "id": "SFD-015",
     "collectorNumber": "015/221",
-    "name": "Perched Grimwyrm",
+    "name": "Grimwyrm perché",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -462,7 +478,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Jouez-moi uniquement sur un champ de bataille que vous avez conquis ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -471,7 +487,7 @@
   {
     "id": "SFD-016",
     "collectorNumber": "016/221",
-    "name": "Recurve Bow",
+    "name": "Arc courbe",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -490,8 +506,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [furie] ([furie] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -500,7 +518,7 @@
   {
     "id": "SFD-017",
     "collectorNumber": "017/221",
-    "name": "Sudden Storm",
+    "name": "Tempête soudaine",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -519,8 +537,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Infligez 2 dégâts à une unité sur un champ de bataille. Si elle attaque, infligez-lui 4 dégâts à la place.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -529,7 +550,7 @@
   {
     "id": "SFD-018",
     "collectorNumber": "018/221",
-    "name": "Void Hatchling",
+    "name": "Nouveau-né du Néant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -549,7 +570,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Si vous devez révéler des cartes d'un deck, regardez d'abord la carte du dessus. Vous pouvez la recycler. Révélez ensuite les cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -558,7 +579,7 @@
   {
     "id": "SFD-019",
     "collectorNumber": "019/221",
-    "name": "Assembly Rig",
+    "name": "Plateforme d'assemblage",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -578,7 +599,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "[1] [furie], recyclez une unité de votre défausse, [incliner] : jouez dans votre base un jeton d'unité Mech de 3 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -587,7 +608,7 @@
   {
     "id": "SFD-020",
     "collectorNumber": "020/221",
-    "name": "Draven - Vanquisher",
+    "name": "Draven - Vainqueur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -609,7 +630,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je remporte un combat, jouez un jeton d'équipement Or épuisé. Lorsque j'attaque ou défends, vous pouvez payer [furie] pour me donner +2 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -617,8 +638,8 @@
   },
   {
     "id": "SFD-020a",
-    "collectorNumber": "020/221",
-    "name": "Draven - Vanquisher",
+    "collectorNumber": "020a/221",
+    "name": "Draven - Vainqueur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -640,7 +661,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je remporte un combat, jouez un jeton d'équipement Or épuisé. Lorsque j'attaque ou défends, vous pouvez payer [furie] pour me donner +2 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -649,7 +670,7 @@
   {
     "id": "SFD-021",
     "collectorNumber": "021/221",
-    "name": "Ferrous Forerunner",
+    "name": "Précurseur ferreux",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -675,8 +696,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Glas"
+    ],
+    "effect": "GLAS — Jouez dans votre base deux jetons d'unité Mech de 3 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -685,7 +708,7 @@
   {
     "id": "SFD-022",
     "collectorNumber": "022/221",
-    "name": "Long Sword",
+    "name": "Épée longue",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -711,8 +734,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Dégainage rapide",
+      "Équiper"
+    ],
+    "effect": "DÉGAINAGE RAPIDE. ÉQUIPER [furie] ([furie] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -721,7 +747,7 @@
   {
     "id": "SFD-023",
     "collectorNumber": "023/221",
-    "name": "Piercing Light",
+    "name": "Lumière perforante",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -747,8 +773,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Répétition"
+    ],
+    "effect": "RÉPÉTITION [2] [furie] (Vous pouvez payer le coût supplémentaire pour répéter l'effet de ce sort.) Infligez 2 dégâts à une unité sur un champ de bataille, puis 2 dégâts à jusqu'à une autre unité.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -757,7 +785,7 @@
   {
     "id": "SFD-024",
     "collectorNumber": "024/221",
-    "name": "Rell - Magnetic",
+    "name": "Rell - Magnétique",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -778,8 +806,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Tank"
+    ],
+    "effect": "TANK (Les dégâts de combat doivent m'être assignés en premier.) Lorsque j'attaque, vous pouvez jouer un Équipement coûtant au plus [2] Énergie en ignorant son coût. Si vous le faites, attachez-le-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -788,7 +818,7 @@
   {
     "id": "SFD-025",
     "collectorNumber": "025/221",
-    "name": "Rengar - Pouncing",
+    "name": "Rengar - Bondissant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -816,8 +846,11 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut",
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) ASSAUT 2 (+2 [might] tant que j'attaque.) Vous pouvez me jouer sur un champ de bataille que vous attaquez.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -826,7 +859,7 @@
   {
     "id": "SFD-026",
     "collectorNumber": "026/221",
-    "name": "Rumble - Hotheaded",
+    "name": "Rumble - Tête brûlée",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -847,8 +880,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "Vos Mechs ont ASSAUT. (+1 [might] tant qu'ils attaquent.) Lorsque je conquiers, vous pouvez recycler une autre unité alliée pour jouer un Mech depuis votre défausse. Réduisez son coût en Énergie de la Might de l'unité recyclée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -856,8 +891,8 @@
   },
   {
     "id": "SFD-026a",
-    "collectorNumber": "026/221",
-    "name": "Rumble - Hotheaded",
+    "collectorNumber": "026a/221",
+    "name": "Rumble - Tête brûlée",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -878,8 +913,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "Vos Mechs ont ASSAUT. (+1 [might] tant qu'ils attaquent.) Lorsque je conquiers, vous pouvez recycler une autre unité alliée pour jouer un Mech depuis votre défausse. Réduisez son coût en Énergie de la Might de l'unité recyclée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -888,7 +925,7 @@
   {
     "id": "SFD-027",
     "collectorNumber": "027/221",
-    "name": "Dunebreaker",
+    "name": "Briseur de dunes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -915,7 +952,7 @@
     },
     "might": 7,
     "keywords": [],
-    "effect": null,
+    "effect": "Si vous avez au plus 2 cartes en main, j'arrive préparé. Lorsque je tiens, piochez 2 cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -924,7 +961,7 @@
   {
     "id": "SFD-028",
     "collectorNumber": "028/221",
-    "name": "Lucian - Gunslinger",
+    "name": "Lucian - Pistolero",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -945,8 +982,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "ASSAUT (+1 [might] tant que j'attaque.) Lorsque j'attaque, infligez à une unité ennemie ici un nombre de dégâts égal à ma valeur d'ASSAUT.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -954,8 +993,8 @@
   },
   {
     "id": "SFD-028a",
-    "collectorNumber": "028/221",
-    "name": "Lucian - Gunslinger",
+    "collectorNumber": "028a/221",
+    "name": "Lucian - Pistolero",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -976,8 +1015,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "ASSAUT (+1 [might] tant que j'attaque.) Lorsque j'attaque, infligez à une unité ennemie ici un nombre de dégâts égal à ma valeur d'ASSAUT.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -986,7 +1027,7 @@
   {
     "id": "SFD-029",
     "collectorNumber": "029/221",
-    "name": "Rek'Sai - Breacher",
+    "name": "Rek'Sai - Briseuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -1007,8 +1048,11 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Assaut"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [furie] comme coût supplémentaire pour que cette unité arrive préparée.) ASSAUT (+1 [might] tant que j'attaque.) Les unités alliées jouées depuis une zone autre que la main d'un joueur ont ACCÉLÉRATION.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1016,8 +1060,8 @@
   },
   {
     "id": "SFD-029a",
-    "collectorNumber": "029/221",
-    "name": "Rek'Sai - Breacher",
+    "collectorNumber": "029a/221",
+    "name": "Rek'Sai - Briseuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -1038,8 +1082,11 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Assaut"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [furie] comme coût supplémentaire pour que cette unité arrive préparée.) ASSAUT (+1 [might] tant que j'attaque.) Les unités alliées jouées depuis une zone autre que la main d'un joueur ont ACCÉLÉRATION.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1048,7 +1095,7 @@
   {
     "id": "SFD-030",
     "collectorNumber": "030/221",
-    "name": "Skyfall of Areion",
+    "name": "Chute céleste d'Areion",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -1067,8 +1114,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [1] [furie] ([1] [furie] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1077,7 +1126,7 @@
   {
     "id": "SFD-031",
     "collectorNumber": "031/221",
-    "name": "Desert's Call",
+    "name": "Appel du désert",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1096,8 +1145,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Répétition"
+    ],
+    "effect": "RÉPÉTITION [2] (Vous pouvez payer le coût supplémentaire pour répéter l'effet de ce sort.) Jouez un jeton d'unité Soldat de sable de 2 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1106,7 +1157,7 @@
   {
     "id": "SFD-032",
     "collectorNumber": "032/221",
-    "name": "Disarming Rake",
+    "name": "Râteau désarmant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1133,7 +1184,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, vous pouvez détruire un équipement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1142,7 +1193,7 @@
   {
     "id": "SFD-033",
     "collectorNumber": "033/221",
-    "name": "Doran's Shield",
+    "name": "Bouclier de Doran",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1161,8 +1212,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1171,7 +1224,7 @@
   {
     "id": "SFD-034",
     "collectorNumber": "034/221",
-    "name": "Feral Strength",
+    "name": "Force bestiale",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1190,8 +1243,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction",
+      "Répétition"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) RÉPÉTITION [2]. Donnez +2 [might] à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1200,7 +1256,7 @@
   {
     "id": "SFD-035",
     "collectorNumber": "035/221",
-    "name": "Guardian of the Passage",
+    "name": "Gardien du passage",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1220,7 +1276,7 @@
     },
     "might": 6,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je tiens, vous pouvez renvoyer une unité ou un équipement de votre défausse dans votre main.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1229,7 +1285,7 @@
   {
     "id": "SFD-036",
     "collectorNumber": "036/221",
-    "name": "Lonely Poro",
+    "name": "Poro solitaire",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1248,8 +1304,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Glas"
+    ],
+    "effect": "GLAS — Si je suis mort seul, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1258,7 +1316,7 @@
   {
     "id": "SFD-037",
     "collectorNumber": "037/221",
-    "name": "Navori Scout",
+    "name": "Éclaireur de Navori",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1277,8 +1335,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1287,7 +1347,7 @@
   {
     "id": "SFD-038",
     "collectorNumber": "038/221",
-    "name": "Ribbon Dancer",
+    "name": "Danseuse au ruban",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1307,7 +1367,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace vers un champ de bataille, donnez +1 [might] à une autre unité alliée pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1316,7 +1376,7 @@
   {
     "id": "SFD-039",
     "collectorNumber": "039/221",
-    "name": "Royal Entourage",
+    "name": "Entourage royal",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1343,7 +1403,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, préparez ou épuisez une légende.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1352,7 +1412,7 @@
   {
     "id": "SFD-040",
     "collectorNumber": "040/221",
-    "name": "Thwonk!",
+    "name": "Bam !",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -1371,8 +1431,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Répétition"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [2]. Étourdissez une unité attaquante.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1381,7 +1444,7 @@
   {
     "id": "SFD-041",
     "collectorNumber": "041/221",
-    "name": "Apprentice Smith",
+    "name": "Forgeron apprenti",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1401,7 +1464,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace, révélez la carte du dessus de votre deck principal. Si c'est un équipement, mettez-la dans votre main. Sinon, recyclez-la.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1410,7 +1473,7 @@
   {
     "id": "SFD-042",
     "collectorNumber": "042/221",
-    "name": "Brutalizer",
+    "name": "Brutaliseur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1429,8 +1492,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1439,7 +1504,7 @@
   {
     "id": "SFD-043",
     "collectorNumber": "043/221",
-    "name": "Emperor's Divide",
+    "name": "Division de l'Empereur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1458,8 +1523,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Déplacez n'importe quel nombre d'unités alliées d'un champ de bataille vers leur base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1468,7 +1536,7 @@
   {
     "id": "SFD-044",
     "collectorNumber": "044/221",
-    "name": "Legion Quartermaster",
+    "name": "Quartier-maître de la Légion",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1488,7 +1556,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Comme coût supplémentaire pour me jouer, renvoyez un équipement allié dans la main de son propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1497,7 +1565,7 @@
   {
     "id": "SFD-045",
     "collectorNumber": "045/221",
-    "name": "Not So Fast",
+    "name": "Pas si vite",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1523,8 +1591,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Contrez un sort ou une capacité ennemie qui choisit une unité ou un équipement allié.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1533,7 +1603,7 @@
   {
     "id": "SFD-046",
     "collectorNumber": "046/221",
-    "name": "Poro Snax",
+    "name": "Friandises pour Poro",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1560,7 +1630,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous jouez cette carte, piochez 1 carte. [1] [calme], [incliner], détruisez cette carte : piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1569,7 +1639,7 @@
   {
     "id": "SFD-047",
     "collectorNumber": "047/221",
-    "name": "Simian Ancestor",
+    "name": "Ancêtre simiesque",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1596,7 +1666,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me renforcez, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1605,7 +1675,7 @@
   {
     "id": "SFD-048",
     "collectorNumber": "048/221",
-    "name": "Stellacorn Herder",
+    "name": "Berger de stellacornes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -1625,7 +1695,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1634,7 +1704,7 @@
   {
     "id": "SFD-049",
     "collectorNumber": "049/221",
-    "name": "Aphelios - Exalted",
+    "name": "Aphelios - Exalté",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1663,7 +1733,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous m'attachez un Équipement, choisissez une option que vous n'avez pas choisie ce tour-ci : préparez 2 runes ; canalisez 1 rune épuisée ; ou renforcez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1700,8 +1770,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "[calme] : ACTION — Choisissez une unité que vous contrôlez. Déplacez-moi à son emplacement et déplacez-la à mon emplacement d'origine. Si elle est équipée, vous pouvez attacher l'un de ses Équipements à moi. Une seule fois par tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1709,7 +1781,7 @@
   },
   {
     "id": "SFD-050a",
-    "collectorNumber": "050/221",
+    "collectorNumber": "050a/221",
     "name": "Azir - Ascendant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
@@ -1738,8 +1810,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "[calme] : ACTION — Choisissez une unité que vous contrôlez. Déplacez-moi à son emplacement et déplacez-la à mon emplacement d'origine. Si elle est équipée, vous pouvez attacher l'un de ses Équipements à moi. Une seule fois par tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1748,7 +1822,7 @@
   {
     "id": "SFD-051",
     "collectorNumber": "051/221",
-    "name": "Guardian Angel",
+    "name": "Ange gardien",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1767,8 +1841,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1777,7 +1853,7 @@
   {
     "id": "SFD-052",
     "collectorNumber": "052/221",
-    "name": "Heart of Dark Ice",
+    "name": "Cœur de glace noire",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1804,7 +1880,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "[incliner] : donnez +3 [might] à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1813,7 +1889,7 @@
   {
     "id": "SFD-053",
     "collectorNumber": "053/221",
-    "name": "Janna - Savior",
+    "name": "Janna - Salvatrice",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1841,8 +1917,10 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Lorsque vous me jouez, soignez vos unités ici, puis déplacez jusqu'à une unité ennemie d'ici vers sa base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1851,7 +1929,7 @@
   {
     "id": "SFD-054",
     "collectorNumber": "054/221",
-    "name": "Jax - Unmatched",
+    "name": "Jax - Inégalé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1879,8 +1957,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Dégainage rapide"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Chaque Équipement dans votre main a DÉGAINAGE RAPIDE.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1888,8 +1969,8 @@
   },
   {
     "id": "SFD-054a",
-    "collectorNumber": "054/221",
-    "name": "Jax - Unmatched",
+    "collectorNumber": "054a/221",
+    "name": "Jax - Inégalé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -1917,8 +1998,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Dégainage rapide"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Chaque Équipement dans votre main a DÉGAINAGE RAPIDE.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1927,7 +2011,7 @@
   {
     "id": "SFD-055",
     "collectorNumber": "055/221",
-    "name": "Needlessly Large Yordle",
+    "name": "Yordle inutilement gigantesque",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1953,8 +2037,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Bouclier",
+      "Tank"
+    ],
+    "effect": "BOUCLIER 5 (+5 [might] lorsque je défends.) TANK (Les dégâts de combat doivent m'être assignés en premier.) Je coûte [2] [calme] de moins pour chaque point que vous avez marqué en tenant ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1963,7 +2050,7 @@
   {
     "id": "SFD-056",
     "collectorNumber": "056/221",
-    "name": "Sterak's Gage",
+    "name": "Gage de Sterak",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -1989,8 +2076,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Dégainage rapide",
+      "Équiper"
+    ],
+    "effect": "DÉGAINAGE RAPIDE. ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -1999,7 +2089,7 @@
   {
     "id": "SFD-057",
     "collectorNumber": "057/221",
-    "name": "Irelia - Fervent",
+    "name": "Irelia - Fervente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -2020,8 +2110,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Lorsque vous me choisissez ou me préparez, donnez-moi +1 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2029,8 +2121,8 @@
   },
   {
     "id": "SFD-057a",
-    "collectorNumber": "057/221",
-    "name": "Irelia - Fervent",
+    "collectorNumber": "057a/221",
+    "name": "Irelia - Fervente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -2051,8 +2143,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Lorsque vous me choisissez ou me préparez, donnez-moi +1 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2061,7 +2155,7 @@
   {
     "id": "SFD-058",
     "collectorNumber": "058/221",
-    "name": "Ornn - Blacksmith",
+    "name": "Ornn - Forgeron",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -2090,7 +2184,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez ou lorsque je tiens, regardez les 4 cartes du dessus de votre deck principal. Vous pouvez révéler un équipement parmi elles et le mettre dans votre main. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2098,8 +2192,8 @@
   },
   {
     "id": "SFD-058a",
-    "collectorNumber": "058/221",
-    "name": "Ornn - Blacksmith",
+    "collectorNumber": "058a/221",
+    "name": "Ornn - Forgeron",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -2128,7 +2222,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez ou lorsque je tiens, regardez les 4 cartes du dessus de votre deck principal. Vous pouvez révéler un équipement parmi elles et le mettre dans votre main. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2163,8 +2257,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [1] [calme]. Tant que cet Équipement est attaché à une unité, son texte d'effet devient une copie du texte de cette unité.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2199,8 +2295,10 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Tant que je suis sur un champ de bataille, les adversaires ne peuvent pas marquer de points.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2209,7 +2307,7 @@
   {
     "id": "SFD-061",
     "collectorNumber": "061/221",
-    "name": "Aspiring Engineer",
+    "name": "Ingénieur en devenir",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2236,7 +2334,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, renvoyez un équipement de votre défausse dans votre main.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2245,7 +2343,7 @@
   {
     "id": "SFD-062",
     "collectorNumber": "062/221",
-    "name": "Bubble Bot",
+    "name": "Robot à bulles",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2265,7 +2363,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, préparez un autre Mech allié.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2274,7 +2372,7 @@
   {
     "id": "SFD-063",
     "collectorNumber": "063/221",
-    "name": "Chemtech Cask",
+    "name": "Fût techno-chimique",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2294,7 +2392,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous jouez un sort pendant le tour d'un adversaire, vous pouvez m'épuiser pour jouer un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2303,7 +2401,7 @@
   {
     "id": "SFD-064",
     "collectorNumber": "064/221",
-    "name": "Cloth Armor",
+    "name": "Armure d'étoffe",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2322,8 +2420,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Dégainage rapide",
+      "Équiper"
+    ],
+    "effect": "DÉGAINAGE RAPIDE. ÉQUIPER [esprit] ([esprit] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2332,7 +2433,7 @@
   {
     "id": "SFD-065",
     "collectorNumber": "065/221",
-    "name": "Forecaster",
+    "name": "Prévisionniste",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2351,8 +2452,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Vision"
+    ],
+    "effect": "Vos Mechs ont VISION. (Lorsque vous jouez un Mech, vous pouvez regarder la carte du dessus de votre deck principal et la recycler.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2361,7 +2464,7 @@
   {
     "id": "SFD-066",
     "collectorNumber": "066/221",
-    "name": "Frigid Touch",
+    "name": "Toucher glacial",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2380,8 +2483,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction",
+      "Répétition"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) RÉPÉTITION [2]. Donnez -2 [might] à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2390,7 +2496,7 @@
   {
     "id": "SFD-067",
     "collectorNumber": "067/221",
-    "name": "Frostcoat Cub",
+    "name": "Ourson au pelage de givre",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2410,7 +2516,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez payer [esprit] comme coût supplémentaire pour me jouer. Lorsque vous me jouez, si vous avez payé ce coût supplémentaire, donnez -2 [might] à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2419,7 +2525,7 @@
   {
     "id": "SFD-068",
     "collectorNumber": "068/221",
-    "name": "Gearhead",
+    "name": "Mécano",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2438,8 +2544,10 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [esprit] comme coût supplémentaire pour que cette unité arrive préparée.) Chaque Équipement qui m'est attaché donne le double de son bonus de Might de base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2448,7 +2556,7 @@
   {
     "id": "SFD-069",
     "collectorNumber": "069/221",
-    "name": "Plundering Poro",
+    "name": "Poro pillard",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2468,7 +2576,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je conquiers, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2477,7 +2585,7 @@
   {
     "id": "SFD-070",
     "collectorNumber": "070/221",
-    "name": "Wages of Pain",
+    "name": "Salaire de la douleur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -2496,8 +2604,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Infligez 3 dégâts à une unité sur un champ de bataille. Jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2506,7 +2617,7 @@
   {
     "id": "SFD-071",
     "collectorNumber": "071/221",
-    "name": "Breakneck Mech",
+    "name": "Méca casse-cou",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2532,8 +2643,11 @@
       ]
     },
     "might": 7,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Ganking"
+    ],
+    "effect": "Vos Mechs ont DÉVIATION et GANKING. J'arrive préparé si vous contrôlez un autre Mech.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2542,7 +2656,7 @@
   {
     "id": "SFD-072",
     "collectorNumber": "072/221",
-    "name": "Dropboarder",
+    "name": "Planchiste",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2562,7 +2676,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, si vous contrôlez au moins 2 équipements, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2571,7 +2685,7 @@
   {
     "id": "SFD-073",
     "collectorNumber": "073/221",
-    "name": "Experimental Hexplate",
+    "name": "Plaque hextech expérimentale",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2590,8 +2704,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [esprit] ([esprit] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2620,7 +2736,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, vous pouvez détruire un équipement coûtant au plus [1] Énergie. Si vous le faites, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2629,7 +2745,7 @@
   {
     "id": "SFD-075",
     "collectorNumber": "075/221",
-    "name": "Prize of Progress",
+    "name": "Prix du progrès",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2656,7 +2772,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous utilisez une capacité activée d'un équipement, donnez-moi +1 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2665,7 +2781,7 @@
   {
     "id": "SFD-076",
     "collectorNumber": "076/221",
-    "name": "Production Surge",
+    "name": "Surtension de production",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2692,7 +2808,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Ce sort coûte [2] de moins si vous contrôlez un Mech. Jouez dans votre base un jeton d'unité Mech de 3 [might]. Piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2701,7 +2817,7 @@
   {
     "id": "SFD-077",
     "collectorNumber": "077/221",
-    "name": "Rocket Barrage",
+    "name": "Barrage de roquettes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2727,8 +2843,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Répétition"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [4] [esprit]. Choisissez une option : infligez 4 dégâts à une unité dans une base ; ou détruisez un équipement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2737,7 +2856,7 @@
   {
     "id": "SFD-078",
     "collectorNumber": "078/221",
-    "name": "Temporal Portal",
+    "name": "Portail temporel",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -2756,8 +2875,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Répétition"
+    ],
+    "effect": "[esprit], [incliner] : donnez à votre prochain sort de ce tour RÉPÉTITION avec un coût de répétition égal à son coût.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2766,7 +2887,7 @@
   {
     "id": "SFD-079",
     "collectorNumber": "079/221",
-    "name": "Bard - Mercurial",
+    "name": "Bard - Mercuriel",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -2795,7 +2916,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez épuiser votre légende comme coût supplémentaire pour me jouer. Si vous le faites, déplacez n'importe quel nombre de vos unités vers un champ de bataille ouvert.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2804,7 +2925,7 @@
   {
     "id": "SFD-080",
     "collectorNumber": "080/221",
-    "name": "Bellows Breath",
+    "name": "Souffle de soufflet",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -2830,8 +2951,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Répétition"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [1] [esprit]. Infligez 1 dégât à jusqu'à trois unités au même emplacement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2840,7 +2964,7 @@
   {
     "id": "SFD-081",
     "collectorNumber": "081/221",
-    "name": "Card Sharp",
+    "name": "Tricheur aux cartes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -2860,7 +2984,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, vous et chaque adversaire pouvez jouer un jeton d'équipement Or épuisé. Pour chaque adversaire qui le fait, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2869,7 +2993,7 @@
   {
     "id": "SFD-082",
     "collectorNumber": "082/221",
-    "name": "Ezreal - Dashing",
+    "name": "Ezreal - Fringant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -2897,8 +3021,10 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "Lorsque j'attaque ou défends, infligez à une unité ennemie ici un nombre de dégâts égal à ma Might. Je n'inflige pas de dégâts de combat. [esprit] : ACTION — Déplacez-moi vers votre base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2906,8 +3032,8 @@
   },
   {
     "id": "SFD-082a",
-    "collectorNumber": "082/221",
-    "name": "Ezreal - Dashing",
+    "collectorNumber": "082a/221",
+    "name": "Ezreal - Fringant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -2935,8 +3061,10 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "Lorsque j'attaque ou défends, infligez à une unité ennemie ici un nombre de dégâts égal à ma Might. Je n'inflige pas de dégâts de combat. [esprit] : ACTION — Déplacez-moi vers votre base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2945,7 +3073,7 @@
   {
     "id": "SFD-083",
     "collectorNumber": "083/221",
-    "name": "Hextech Anomaly",
+    "name": "Anomalie Hextech",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -2971,8 +3099,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — Payez n'importe quelle quantité d'Énergie pour AJOUTER autant d'Énergie.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -2981,7 +3111,7 @@
   {
     "id": "SFD-084",
     "collectorNumber": "084/221",
-    "name": "Jayce - Man of Progress",
+    "name": "Jayce - Homme de progrès",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -3003,7 +3133,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, vous pouvez détruire un équipement allié. Si vous le faites, vous pouvez jouer depuis votre main ce tour-ci un équipement coûtant au plus [7] Énergie en ignorant son coût en Énergie. Vous devez toujours payer son coût en Pouvoir.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3012,7 +3142,7 @@
   {
     "id": "SFD-085",
     "collectorNumber": "085/221",
-    "name": "Ornn - Forge God",
+    "name": "Ornn - Dieu de la forge",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -3033,8 +3163,12 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "DÉVIATION 2. MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) J'ai +1 [might] pour chaque équipement allié.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3042,8 +3176,8 @@
   },
   {
     "id": "SFD-085a",
-    "collectorNumber": "085/221",
-    "name": "Ornn - Forge God",
+    "collectorNumber": "085a/221",
+    "name": "Ornn - Dieu de la forge",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -3064,8 +3198,12 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "DÉVIATION 2. MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) J'ai +1 [might] pour chaque équipement allié.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3074,7 +3212,7 @@
   {
     "id": "SFD-086",
     "collectorNumber": "086/221",
-    "name": "World Atlas",
+    "name": "Atlas mondial",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -3093,8 +3231,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [esprit] ([esprit] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3103,7 +3243,7 @@
   {
     "id": "SFD-087",
     "collectorNumber": "087/221",
-    "name": "Premonition",
+    "name": "Prémonition",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -3129,8 +3269,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Piochez 3 cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3139,7 +3281,7 @@
   {
     "id": "SFD-088",
     "collectorNumber": "088/221",
-    "name": "Renata Glasc - Mastermind",
+    "name": "Renata Glasc - Stratège",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -3161,7 +3303,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "[1] [esprit] : piochez 1 carte. [4] [esprit] [esprit] [esprit] [esprit], [incliner] : marquez 1 point. Utilisez ces capacités uniquement tant que je suis sur un champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3169,8 +3311,8 @@
   },
   {
     "id": "SFD-088a",
-    "collectorNumber": "088/221",
-    "name": "Renata Glasc - Mastermind",
+    "collectorNumber": "088a/221",
+    "name": "Renata Glasc - Stratège",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -3192,7 +3334,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "[1] [esprit] : piochez 1 carte. [4] [esprit] [esprit] [esprit] [esprit], [incliner] : marquez 1 point. Utilisez ces capacités uniquement tant que je suis sur un champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3201,7 +3343,7 @@
   {
     "id": "SFD-089",
     "collectorNumber": "089/221",
-    "name": "Rumble - Scrapper",
+    "name": "Rumble - Ferrailleur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -3230,7 +3372,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos Mechs ont +1 [might], moi y compris. Lorsque je tiens, jouez dans votre base un jeton d'unité Mech de 3 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3238,8 +3380,8 @@
   },
   {
     "id": "SFD-089a",
-    "collectorNumber": "089/221",
-    "name": "Rumble - Scrapper",
+    "collectorNumber": "089a/221",
+    "name": "Rumble - Ferrailleur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -3268,7 +3410,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos Mechs ont +1 [might], moi y compris. Lorsque je tiens, jouez dans votre base un jeton d'unité Mech de 3 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3277,7 +3419,7 @@
   {
     "id": "SFD-090",
     "collectorNumber": "090/221",
-    "name": "The Zero Drive",
+    "name": "Le Disque Zéro",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -3296,8 +3438,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [1] [esprit]. [3] [esprit], bannissez cet Équipement : jouez toutes les unités bannies avec lui en ignorant leurs coûts. Utilisez uniquement cette capacité s'il n'est pas attaché.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3306,7 +3450,7 @@
   {
     "id": "SFD-091",
     "collectorNumber": "091/221",
-    "name": "Buhru Captain",
+    "name": "Capitaine Buhru",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3333,7 +3477,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, piochez 1 carte ou renforcez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3342,7 +3486,7 @@
   {
     "id": "SFD-092",
     "collectorNumber": "092/221",
-    "name": "Combat Chef",
+    "name": "Chef de combat",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3361,8 +3505,11 @@
       "power": []
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3371,7 +3518,7 @@
   {
     "id": "SFD-093",
     "collectorNumber": "093/221",
-    "name": "Dauntless Vanguard",
+    "name": "Avant-garde intrépide",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3398,7 +3545,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez me jouer sur un champ de bataille occupé par un adversaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3407,7 +3554,7 @@
   {
     "id": "SFD-094",
     "collectorNumber": "094/221",
-    "name": "Direwing",
+    "name": "Aile funeste",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3427,7 +3574,7 @@
     },
     "might": 7,
     "keywords": [],
-    "effect": null,
+    "effect": "J'arrive préparé si vous contrôlez un autre Dragon.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3436,7 +3583,7 @@
   {
     "id": "SFD-095",
     "collectorNumber": "095/221",
-    "name": "Doran's Blade",
+    "name": "Lame de Doran",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3455,8 +3602,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [corps] ([corps] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3465,7 +3614,7 @@
   {
     "id": "SFD-096",
     "collectorNumber": "096/221",
-    "name": "Laurent Bladekeeper",
+    "name": "Garde-lame Laurent",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3484,8 +3633,10 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Ganking"
+    ],
+    "effect": "GANKING (Cette unité peut se déplacer d'un champ de bataille à un autre.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3494,7 +3645,7 @@
   {
     "id": "SFD-097",
     "collectorNumber": "097/221",
-    "name": "Punch First",
+    "name": "Frapper d'abord",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3520,8 +3671,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Donnez +5 [might] à une unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3530,7 +3683,7 @@
   {
     "id": "SFD-098",
     "collectorNumber": "098/221",
-    "name": "Sea Monkey",
+    "name": "Singe des mers",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3550,7 +3703,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez payer [1] comme coût supplémentaire pour me jouer. Lorsque vous me jouez, si vous l'avez payé, renforcez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3559,7 +3712,7 @@
   {
     "id": "SFD-099",
     "collectorNumber": "099/221",
-    "name": "Veteran Poro",
+    "name": "Poro vétéran",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3578,8 +3731,11 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3588,7 +3744,7 @@
   {
     "id": "SFD-100",
     "collectorNumber": "100/221",
-    "name": "Yordle Explorer",
+    "name": "Explorateur yordle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -3608,7 +3764,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous jouez une carte dont le coût en Pouvoir est d'au moins [rune] [rune], piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3617,7 +3773,7 @@
   {
     "id": "SFD-101",
     "collectorNumber": "101/221",
-    "name": "Fae Dragon",
+    "name": "Dragon féerique",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3644,7 +3800,7 @@
     },
     "might": 7,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, renforcez jusqu'à quatre unités alliées. Lorsque vous dépensez un renfort, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3653,7 +3809,7 @@
   {
     "id": "SFD-102",
     "collectorNumber": "102/221",
-    "name": "Hexdrinker",
+    "name": "Buveuse de maléfice",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3672,8 +3828,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [corps] ([corps] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3682,7 +3840,7 @@
   {
     "id": "SFD-103",
     "collectorNumber": "103/221",
-    "name": "Jaull-Fish",
+    "name": "Poisson-Jaull",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3708,8 +3866,11 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Puissant"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [corps] comme coût supplémentaire pour que cette unité arrive préparée.) Je coûte [2] de moins pour chacune de vos unités PUISSANTES. (Une unité est PUISSANTE tant qu'elle a au moins 5 Might.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3718,7 +3879,7 @@
   {
     "id": "SFD-104",
     "collectorNumber": "104/221",
-    "name": "Petricite Monument",
+    "name": "Monument de pétricite",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3737,8 +3898,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation",
+      "Temporaire"
+    ],
+    "effect": "TEMPORAIRE (Détruisez-moi au début de la phase de début de mon contrôleur, avant le décompte des points.) Les unités alliées ont DÉVIATION.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3747,7 +3911,7 @@
   {
     "id": "SFD-105",
     "collectorNumber": "105/221",
-    "name": "Ruin Runner",
+    "name": "Coureuse des ruines",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3767,7 +3931,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Je ne peux pas être choisi par les sorts et capacités ennemis.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3776,7 +3940,7 @@
   {
     "id": "SFD-106",
     "collectorNumber": "106/221",
-    "name": "Show of Strength",
+    "name": "Démonstration de force",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3802,8 +3966,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant",
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Piochez 1 carte pour chacune de vos unités PUISSANTES.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3812,7 +3979,7 @@
   {
     "id": "SFD-107",
     "collectorNumber": "107/221",
-    "name": "Strike Down",
+    "name": "Abattre",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3839,7 +4006,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Choisissez une unité alliée équipée. Elle inflige à une unité ennemie un nombre de dégâts égal à sa Might. Détachez ensuite l'un de ses Équipements.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3848,7 +4015,7 @@
   {
     "id": "SFD-108",
     "collectorNumber": "108/221",
-    "name": "Warmog's Armor",
+    "name": "Armure de Warmog",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -3867,8 +4034,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [corps] ([corps] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3877,7 +4046,7 @@
   {
     "id": "SFD-109",
     "collectorNumber": "109/221",
-    "name": "Akshan - Mischievous",
+    "name": "Akshan - Espiègle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -3898,8 +4067,11 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Vous pouvez payer [corps] [corps] comme coût supplémentaire pour me jouer. Si vous le faites, déplacez un équipement ennemi vers votre base. Vous le contrôlez jusqu'à ce que je quitte le plateau. Si c'est un Équipement, attachez-le-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3908,7 +4080,7 @@
   {
     "id": "SFD-110",
     "collectorNumber": "110/221",
-    "name": "Fiora - Peerless",
+    "name": "Fiora - Sans égale",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -3937,7 +4109,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque ou défends en un-contre-un, doublez ma Might pour ce combat.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3945,8 +4117,8 @@
   },
   {
     "id": "SFD-110a",
-    "collectorNumber": "110/221",
-    "name": "Fiora - Peerless",
+    "collectorNumber": "110a/221",
+    "name": "Fiora - Sans égale",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -3975,7 +4147,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque ou défends en un-contre-un, doublez ma Might pour ce combat.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -3984,7 +4156,7 @@
   {
     "id": "SFD-111",
     "collectorNumber": "111/221",
-    "name": "Here to Help",
+    "name": "Coup de main",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4010,8 +4182,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Jouez une unité de votre main sur un champ de bataille que vous contrôlez en réduisant son coût de [3].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4020,7 +4195,7 @@
   {
     "id": "SFD-112",
     "collectorNumber": "112/221",
-    "name": "Kato the Arm",
+    "name": "Kato le Bras",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4046,8 +4221,10 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Lorsque je me déplace vers un champ de bataille, donnez à une autre unité alliée mes mots-clés et +[might] égal à ma Might pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4056,7 +4233,7 @@
   {
     "id": "SFD-113",
     "collectorNumber": "113/221",
-    "name": "Lucian - Merciless",
+    "name": "Lucian - Impitoyable",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4077,8 +4254,11 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) La première fois que je conquiers à chaque tour, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4086,8 +4266,8 @@
   },
   {
     "id": "SFD-113a",
-    "collectorNumber": "113/221",
-    "name": "Lucian - Merciless",
+    "collectorNumber": "113a/221",
+    "name": "Lucian - Impitoyable",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -4108,8 +4288,11 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) La première fois que je conquiers à chaque tour, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4118,7 +4301,7 @@
   {
     "id": "SFD-114",
     "collectorNumber": "114/221",
-    "name": "Marching Orders",
+    "name": "Ordres de marche",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4137,8 +4320,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Répétition"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [3]. Choisissez une unité alliée n'importe où et une unité ennemie sur un champ de bataille. Elles s'infligent mutuellement des dégâts égaux à leur Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4147,7 +4333,7 @@
   {
     "id": "SFD-115",
     "collectorNumber": "115/221",
-    "name": "Trinity Force",
+    "name": "Force de la trinité",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4166,8 +4352,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [corps] ([corps] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4176,7 +4364,7 @@
   {
     "id": "SFD-116",
     "collectorNumber": "116/221",
-    "name": "Yone - Blademaster",
+    "name": "Yone - Maître des lames",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4204,8 +4392,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Lorsque je conquiers un champ de bataille qui n'était contrôlé par personne, infligez à une unité ennemie dans une base un nombre de dégâts égal à ma Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4214,7 +4405,7 @@
   {
     "id": "SFD-117",
     "collectorNumber": "117/221",
-    "name": "Ancient Henge",
+    "name": "Henge ancien",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -4240,8 +4431,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — Payez n'importe quelle quantité d'Énergie pour AJOUTER autant de runes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4250,7 +4443,7 @@
   {
     "id": "SFD-118",
     "collectorNumber": "118/221",
-    "name": "Boneshiver",
+    "name": "Friss'os",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -4269,8 +4462,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [1] [corps].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4279,7 +4474,7 @@
   {
     "id": "SFD-119",
     "collectorNumber": "119/221",
-    "name": "Jax - Unrelenting",
+    "name": "Jax - Implacable",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -4307,8 +4502,11 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Lorsque vous m'attachez un Équipement, vous pouvez payer [1] pour piocher 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4316,8 +4514,8 @@
   },
   {
     "id": "SFD-119a",
-    "collectorNumber": "119/221",
-    "name": "Jax - Unrelenting",
+    "collectorNumber": "119a/221",
+    "name": "Jax - Implacable",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -4345,8 +4543,11 @@
       ]
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Lorsque vous m'attachez un Équipement, vous pouvez payer [1] pour piocher 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4355,7 +4556,7 @@
   {
     "id": "SFD-120",
     "collectorNumber": "120/221",
-    "name": "Sivir - Ambitious",
+    "name": "Sivir - Ambitieuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -4383,8 +4584,10 @@
       ]
     },
     "might": 7,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION 2. Lorsque je conquiers après une attaque, si vous avez assigné au moins 5 dégâts excédentaires aux unités ennemies, vous pouvez infliger autant de dégâts à une unité ennemie.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4392,8 +4595,8 @@
   },
   {
     "id": "SFD-120a",
-    "collectorNumber": "120/221",
-    "name": "Sivir - Ambitious",
+    "collectorNumber": "120a/221",
+    "name": "Sivir - Ambitieuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -4421,8 +4624,10 @@
       ]
     },
     "might": 7,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION 2. Lorsque je conquiers après une attaque, si vous avez assigné au moins 5 dégâts excédentaires aux unités ennemies, vous pouvez infliger autant de dégâts à une unité ennemie.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4431,7 +4636,7 @@
   {
     "id": "SFD-121",
     "collectorNumber": "121/221",
-    "name": "Black Market Broker",
+    "name": "Courtier du marché noir",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4451,7 +4656,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous jouez une carte face cachée, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4460,7 +4665,7 @@
   {
     "id": "SFD-122",
     "collectorNumber": "122/221",
-    "name": "Called Shot",
+    "name": "Tir annoncé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4486,8 +4691,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Répétition"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) RÉPÉTITION [chaos]. Regardez les 2 cartes du dessus de votre deck principal. Mettez-en une dans votre main et recyclez l'autre.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4496,7 +4704,7 @@
   {
     "id": "SFD-123",
     "collectorNumber": "123/221",
-    "name": "Corrupt Enforcer",
+    "name": "Exécuteur corrompu",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4523,7 +4731,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace vers un champ de bataille, défaussez 1 carte. Lorsque je remporte un combat, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4532,7 +4740,7 @@
   {
     "id": "SFD-124",
     "collectorNumber": "124/221",
-    "name": "Doran's Ring",
+    "name": "Anneau de Doran",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4551,8 +4759,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [chaos] ([chaos] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4561,7 +4771,7 @@
   {
     "id": "SFD-125",
     "collectorNumber": "125/221",
-    "name": "Fae Porter",
+    "name": "Porteur féerique",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4581,7 +4791,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace vers un champ de bataille, vous pouvez payer [chaos] pour déplacer une unité que vous contrôlez vers ce même champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4590,7 +4800,7 @@
   {
     "id": "SFD-126",
     "collectorNumber": "126/221",
-    "name": "Loyal Pup",
+    "name": "Chiot fidèle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4610,7 +4820,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous défendez sur un champ de bataille, vous pouvez m'y déplacer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4619,7 +4829,7 @@
   {
     "id": "SFD-127",
     "collectorNumber": "127/221",
-    "name": "Master Bingwen",
+    "name": "Maître Bingwen",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4638,8 +4848,11 @@
       "power": []
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4648,7 +4861,7 @@
   {
     "id": "SFD-128",
     "collectorNumber": "128/221",
-    "name": "Overzealous Fan",
+    "name": "Fan trop zélé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4668,7 +4881,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je défends, vous pouvez me détruire pour déplacer une unité attaquante vers sa base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4677,7 +4890,7 @@
   {
     "id": "SFD-129",
     "collectorNumber": "129/221",
-    "name": "Temptation",
+    "name": "Tentation",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4696,8 +4909,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Répétition"
+    ],
+    "effect": "RÉPÉTITION [2]. Déplacez une unité ennemie vers un emplacement où se trouve une unité contrôlée par le même joueur.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4706,7 +4921,7 @@
   {
     "id": "SFD-130",
     "collectorNumber": "130/221",
-    "name": "Treasure Hunter",
+    "name": "Chasseur de trésors",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -4726,7 +4941,7 @@
     },
     "might": 1,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je me déplace, jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4735,7 +4950,7 @@
   {
     "id": "SFD-131",
     "collectorNumber": "131/221",
-    "name": "Ancient Warmonger",
+    "name": "Belliciste ancestral",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4754,8 +4969,11 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Assaut"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [chaos] comme coût supplémentaire pour que cette unité arrive préparée.) J'ai ASSAUT pour chaque unité ennemie ici. (+1 [might] pour chaque instance d'ASSAUT tant que j'attaque.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4764,7 +4982,7 @@
   {
     "id": "SFD-132",
     "collectorNumber": "132/221",
-    "name": "Beast Below",
+    "name": "Bête des profondeurs",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4791,7 +5009,7 @@
     },
     "might": 8,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, renvoyez une autre unité alliée et une unité ennemie dans la main de leur propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4800,7 +5018,7 @@
   {
     "id": "SFD-133",
     "collectorNumber": "133/221",
-    "name": "Boots of Swiftness",
+    "name": "Bottes de célérité",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4819,8 +5037,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [chaos] ([chaos] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4829,7 +5049,7 @@
   {
     "id": "SFD-134",
     "collectorNumber": "134/221",
-    "name": "Cull",
+    "name": "Abattage",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4848,8 +5068,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [chaos] ([chaos] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4858,7 +5080,7 @@
   {
     "id": "SFD-135",
     "collectorNumber": "135/221",
-    "name": "Factory Recall",
+    "name": "Rappel d'usine",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4877,8 +5099,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Renvoyez un équipement dans la main de son propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4887,7 +5111,7 @@
   {
     "id": "SFD-136",
     "collectorNumber": "136/221",
-    "name": "Hard Bargain",
+    "name": "Marchandage difficile",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4906,8 +5130,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction",
+      "Répétition"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) RÉPÉTITION [2]. Contrez un sort à moins que son contrôleur ne paie [2].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4916,7 +5143,7 @@
   {
     "id": "SFD-137",
     "collectorNumber": "137/221",
-    "name": "Harpoon Squad",
+    "name": "Escouade au harpon",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4936,7 +5163,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je quitte un champ de bataille par un déplacement, donnez-moi +2 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4945,7 +5172,7 @@
   {
     "id": "SFD-138",
     "collectorNumber": "138/221",
-    "name": "Windsinger",
+    "name": "Chantevent",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -4964,8 +5191,10 @@
       "power": []
     },
     "might": 1,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Lorsque vous me jouez, vous pouvez renvoyer dans la main de son propriétaire une autre unité de 3 Might ou moins sur un champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -4974,7 +5203,7 @@
   {
     "id": "SFD-139",
     "collectorNumber": "139/221",
-    "name": "Edge of Night",
+    "name": "Manteau de la nuit",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -4993,8 +5222,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché",
+      "Équiper"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Lorsque vous jouez cette carte face cachée, attachez-la à une unité que vous contrôlez ici. ÉQUIPER [chaos] ([chaos] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5003,7 +5235,7 @@
   {
     "id": "SFD-140",
     "collectorNumber": "140/221",
-    "name": "Fizz - Trickster",
+    "name": "Fizz - Filou",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5032,7 +5264,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, vous pouvez jouer depuis votre défausse un sort coûtant au plus [3] Énergie en ignorant son coût en Énergie. Recyclez ce sort après l'avoir joué. Vous devez toujours payer son coût en Pouvoir.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5041,7 +5273,7 @@
   {
     "id": "SFD-141",
     "collectorNumber": "141/221",
-    "name": "Irelia - Graceful",
+    "name": "Irelia - Gracieuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5070,7 +5302,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos sorts qui me choisissent coûtent [1] ou [rune] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5078,8 +5310,8 @@
   },
   {
     "id": "SFD-141a",
-    "collectorNumber": "141/221",
-    "name": "Irelia - Graceful",
+    "collectorNumber": "141a/221",
+    "name": "Irelia - Gracieuse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -5108,7 +5340,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos sorts qui me choisissent coûtent [1] ou [rune] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5144,7 +5376,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me choisissez avec un sort, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5153,7 +5385,7 @@
   {
     "id": "SFD-143",
     "collectorNumber": "143/221",
-    "name": "Sivir - Mercenary",
+    "name": "Sivir - Mercenaire",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5181,8 +5413,11 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Ganking"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [chaos] comme coût supplémentaire pour que cette unité arrive préparée.) Si vous avez dépensé au moins [rune] [rune] ce tour-ci, j'ai +2 [might] et GANKING.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5190,8 +5425,8 @@
   },
   {
     "id": "SFD-143a",
-    "collectorNumber": "143/221",
-    "name": "Sivir - Mercenary",
+    "collectorNumber": "143a/221",
+    "name": "Sivir - Mercenaire",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -5219,8 +5454,11 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération",
+      "Ganking"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [chaos] comme coût supplémentaire pour que cette unité arrive préparée.) Si vous avez dépensé au moins [rune] [rune] ce tour-ci, j'ai +2 [might] et GANKING.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5229,7 +5467,7 @@
   {
     "id": "SFD-144",
     "collectorNumber": "144/221",
-    "name": "Spirit Wheel",
+    "name": "Roue spirituelle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5249,7 +5487,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous choisissez une unité alliée, vous pouvez payer [1] et épuiser cet équipement pour piocher 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5258,7 +5496,7 @@
   {
     "id": "SFD-145",
     "collectorNumber": "145/221",
-    "name": "Switcheroo",
+    "name": "Échange surprise",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5284,8 +5522,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action",
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) ACTION (Jouez pendant votre tour ou lors des confrontations.) Échangez la Might de deux unités sur le même champ de bataille pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5294,7 +5535,7 @@
   {
     "id": "SFD-146",
     "collectorNumber": "146/221",
-    "name": "Vex - Cheerless",
+    "name": "Vex - Morose",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -5323,7 +5564,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Tant que je suis en combat, les sorts alliés coûtent [1] [rune] de moins, jusqu'à un minimum de [1], et les sorts ennemis coûtent [1] [rune] de plus.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5332,7 +5573,7 @@
   {
     "id": "SFD-147",
     "collectorNumber": "147/221",
-    "name": "Downwell",
+    "name": "Descente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -5359,7 +5600,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Renvoyez toutes les unités et tous les équipements dans la main de leur propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5368,7 +5609,7 @@
   {
     "id": "SFD-148",
     "collectorNumber": "148/221",
-    "name": "Draven - Audacious",
+    "name": "Draven - Audacieux",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -5396,8 +5637,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION. La première fois que je remporte un combat à chaque tour, marquez 1 point. Lorsque je meurs au combat, choisissez un adversaire : il marque 1 point.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5405,8 +5648,8 @@
   },
   {
     "id": "SFD-148a",
-    "collectorNumber": "148/221",
-    "name": "Draven - Audacious",
+    "collectorNumber": "148a/221",
+    "name": "Draven - Audacieux",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -5434,8 +5677,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION. La première fois que je remporte un combat à chaque tour, marquez 1 point. Lorsque je meurs au combat, choisissez un adversaire : il marque 1 point.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5444,7 +5689,7 @@
   {
     "id": "SFD-149",
     "collectorNumber": "149/221",
-    "name": "Ezreal - Prodigy",
+    "name": "Ezreal - Prodige",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -5473,7 +5718,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, défaussez 1 carte, puis piochez 2 cartes. Les coûts supplémentaires facultatifs que vous payez coûtent [1] ou [rune] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5481,8 +5726,8 @@
   },
   {
     "id": "SFD-149a",
-    "collectorNumber": "149/221",
-    "name": "Ezreal - Prodigy",
+    "collectorNumber": "149a/221",
+    "name": "Ezreal - Prodige",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -5511,7 +5756,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, défaussez 1 carte, puis piochez 2 cartes. Les coûts supplémentaires facultatifs que vous payez coûtent [1] ou [rune] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5520,7 +5765,7 @@
   {
     "id": "SFD-150",
     "collectorNumber": "150/221",
-    "name": "Last Rites",
+    "name": "Derniers rites",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -5539,8 +5784,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER — [chaos], recyclez 2 cartes de votre défausse. Lorsque je conquiers ou tiens, vous pouvez jouer une unité depuis votre défausse. Vous devez toujours payer ses coûts.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5549,7 +5796,7 @@
   {
     "id": "SFD-151",
     "collectorNumber": "151/221",
-    "name": "Bonds of Strength",
+    "name": "Liens de force",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5568,8 +5815,11 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction",
+      "Répétition"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) RÉPÉTITION [2]. Donnez +1 [might] à deux unités alliées pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5578,7 +5828,7 @@
   {
     "id": "SFD-152",
     "collectorNumber": "152/221",
-    "name": "Eminent Benefactor",
+    "name": "Bienfaiteur éminent",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5598,7 +5848,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je tiens, jouez deux jetons d'équipement Or épuisés.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5607,7 +5857,7 @@
   {
     "id": "SFD-153",
     "collectorNumber": "153/221",
-    "name": "Eye of the Herald",
+    "name": "Œil du Héraut",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5626,8 +5876,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [ordre] ([ordre] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5636,7 +5888,7 @@
   {
     "id": "SFD-154",
     "collectorNumber": "154/221",
-    "name": "Guards!",
+    "name": "Aux gardes !",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5655,8 +5907,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Jouez un jeton d'unité Soldat de sable de 2 [might]. Ensuite, vous pouvez payer [ordre] pour le préparer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5665,7 +5919,7 @@
   {
     "id": "SFD-155",
     "collectorNumber": "155/221",
-    "name": "Honest Broker",
+    "name": "Courtier honnête",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5684,8 +5938,10 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Glas"
+    ],
+    "effect": "GLAS — Jouez un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5694,7 +5950,7 @@
   {
     "id": "SFD-156",
     "collectorNumber": "156/221",
-    "name": "Laurent Duelist",
+    "name": "Duelliste Laurent",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5713,8 +5969,10 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "ASSAUT 2 (+2 [might] tant que j'attaque.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5723,7 +5981,7 @@
   {
     "id": "SFD-157",
     "collectorNumber": "157/221",
-    "name": "Royal Guard",
+    "name": "Garde royal",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5743,7 +6001,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, jouez ici un jeton d'unité Soldat de sable de 2 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5752,7 +6010,7 @@
   {
     "id": "SFD-158",
     "collectorNumber": "158/221",
-    "name": "Sandshifter",
+    "name": "Transfuge des sables",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5779,7 +6037,7 @@
     },
     "might": 6,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, détruisez une unité ennemie ayant au plus 3 Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5788,7 +6046,7 @@
   {
     "id": "SFD-159",
     "collectorNumber": "159/221",
-    "name": "Trusty Ramhound",
+    "name": "Ramhound fidèle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5808,7 +6066,7 @@
     },
     "might": 2,
     "keywords": [],
-    "effect": null,
+    "effect": "Tant que vous avez une autre unité ici, j'ai +1 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5817,7 +6075,7 @@
   {
     "id": "SFD-160",
     "collectorNumber": "160/221",
-    "name": "Zaun Punk",
+    "name": "Punk de Zaun",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Commune",
@@ -5837,7 +6095,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez détruire un équipement allié comme coût supplémentaire pour me jouer. Si vous le faites, détruisez un équipement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5846,7 +6104,7 @@
   {
     "id": "SFD-161",
     "collectorNumber": "161/221",
-    "name": "B.F. Sword",
+    "name": "BF Glaive",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -5865,8 +6123,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [ordre] ([ordre] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5875,7 +6135,7 @@
   {
     "id": "SFD-162",
     "collectorNumber": "162/221",
-    "name": "Blood Money",
+    "name": "Argent du sang",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -5894,8 +6154,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Détruisez une unité sur un champ de bataille ayant au plus 2 Might. Si c'est une unité ennemie, jouez un jeton d'équipement Or épuisé. Si c'est une unité alliée, jouez-en deux.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5904,7 +6166,7 @@
   {
     "id": "SFD-163",
     "collectorNumber": "163/221",
-    "name": "Deathgrip",
+    "name": "Étreinte mortelle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -5923,8 +6185,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Détruisez une unité alliée pour donner à une autre unité alliée +[might] égal à la Might de l'unité détruite pour ce tour. Piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5933,7 +6197,7 @@
   {
     "id": "SFD-164",
     "collectorNumber": "164/221",
-    "name": "Drag Under",
+    "name": "Entraîner sous l'eau",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -5959,8 +6223,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Je coûte [2] de moins à jouer depuis n'importe quelle zone autre que votre main. Détruisez une unité sur un champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -5969,7 +6235,7 @@
   {
     "id": "SFD-165",
     "collectorNumber": "165/221",
-    "name": "Glasc Mixologist",
+    "name": "Mixologue Glasc",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -5995,8 +6261,10 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Glas"
+    ],
+    "effect": "GLAS — Vous pouvez jouer depuis votre défausse une unité coûtant au plus [3] Énergie et au plus [rune], en ignorant son coût.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6005,7 +6273,7 @@
   {
     "id": "SFD-166",
     "collectorNumber": "166/221",
-    "name": "Rally the Troops",
+    "name": "Rallier les troupes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -6024,8 +6292,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Lorsqu'une unité alliée est jouée ce tour-ci, renforcez-la. Piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6034,7 +6304,7 @@
   {
     "id": "SFD-167",
     "collectorNumber": "167/221",
-    "name": "Unsung Hero",
+    "name": "Héros méconnu",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -6053,8 +6323,11 @@
       "power": []
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Glas",
+      "Puissant"
+    ],
+    "effect": "GLAS — Si j'étais PUISSANT, piochez 2 cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6063,7 +6336,7 @@
   {
     "id": "SFD-168",
     "collectorNumber": "168/221",
-    "name": "Vanguard Armory",
+    "name": "Armurerie de l'Avant-garde",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -6090,7 +6363,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "[incliner] : jouez trois jetons d'unité Recrue de 1 [might]. Vous pouvez les jouer à des emplacements différents.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6099,7 +6372,7 @@
   {
     "id": "SFD-169",
     "collectorNumber": "169/221",
-    "name": "Altar of Memories",
+    "name": "Autel des souvenirs",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6119,7 +6392,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsqu'une unité alliée meurt, vous pouvez m'épuiser pour piocher 1 carte, puis placez une carte de votre main au-dessus ou au-dessous de votre deck principal.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6128,7 +6401,7 @@
   {
     "id": "SFD-170",
     "collectorNumber": "170/221",
-    "name": "Rek'Sai - Swarm Queen",
+    "name": "Rek'Sai - Reine de l'essaim",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6157,7 +6430,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque, révélez les 2 cartes du dessus de votre deck principal. Vous pouvez en bannir une, puis la jouer ; si c'est une unité, vous pouvez la jouer ici. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6165,8 +6438,8 @@
   },
   {
     "id": "SFD-170a",
-    "collectorNumber": "170/221",
-    "name": "Rek'Sai - Swarm Queen",
+    "collectorNumber": "170a/221",
+    "name": "Rek'Sai - Reine de l'essaim",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -6195,7 +6468,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque, révélez les 2 cartes du dessus de votre deck principal. Vous pouvez en bannir une, puis la jouer ; si c'est une unité, vous pouvez la jouer ici. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6204,7 +6477,7 @@
   {
     "id": "SFD-171",
     "collectorNumber": "171/221",
-    "name": "Renata Glasc - Industrialist",
+    "name": "Renata Glasc - Industrielle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6233,7 +6506,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos jetons arrivent préparés.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6241,8 +6514,8 @@
   },
   {
     "id": "SFD-171a",
-    "collectorNumber": "171/221",
-    "name": "Renata Glasc - Industrialist",
+    "collectorNumber": "171a/221",
+    "name": "Renata Glasc - Industrielle",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -6271,7 +6544,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vos jetons arrivent préparés.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6280,7 +6553,7 @@
   {
     "id": "SFD-172",
     "collectorNumber": "172/221",
-    "name": "Sacred Shears",
+    "name": "Cisailles sacrées",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6306,8 +6579,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER [ordre] ([ordre] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6316,7 +6591,7 @@
   {
     "id": "SFD-173",
     "collectorNumber": "173/221",
-    "name": "Soraka - Wanderer",
+    "name": "Soraka - Vagabonde",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6345,7 +6620,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Les dégâts de combat doivent m'être assignés en dernier. Si une autre unité que vous contrôlez ici devait mourir et qu'elle a moins de Might que moi, soignez-la, épuisez-la et rappelez-la à la place.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6354,7 +6629,7 @@
   {
     "id": "SFD-174",
     "collectorNumber": "174/221",
-    "name": "Trove Golem",
+    "name": "Golem au trésor",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6381,7 +6656,7 @@
     },
     "might": 9,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, jouez quatre jetons d'équipement Or épuisés.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6390,7 +6665,7 @@
   {
     "id": "SFD-175",
     "collectorNumber": "175/221",
-    "name": "Undertitan",
+    "name": "Sous-titan",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6417,7 +6692,7 @@
     },
     "might": 5,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez, donnez +2 [might] aux autres unités pour ce tour. Lorsque je suis révélé depuis votre deck, AJOUTEZ [2] Énergie.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6454,8 +6729,10 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Tank"
+    ],
+    "effect": "TANK (Les dégâts de combat doivent m'être assignés en premier.) J'arrive préparé si vous avez au moins deux autres unités dans votre base.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6464,7 +6741,7 @@
   {
     "id": "SFD-177",
     "collectorNumber": "177/221",
-    "name": "Azir - Sovereign",
+    "name": "Azir - Souverain",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6485,8 +6762,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [ordre] comme coût supplémentaire pour que cette unité arrive préparée.) Lorsque j'attaque, vous pouvez déplacer n'importe quel nombre de vos unités jeton vers ce champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6494,8 +6773,8 @@
   },
   {
     "id": "SFD-177a",
-    "collectorNumber": "177/221",
-    "name": "Azir - Sovereign",
+    "collectorNumber": "177a/221",
+    "name": "Azir - Souverain",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -6516,8 +6795,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [ordre] comme coût supplémentaire pour que cette unité arrive préparée.) Lorsque j'attaque, vous pouvez déplacer n'importe quel nombre de vos unités jeton vers ce champ de bataille.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6526,7 +6807,7 @@
   {
     "id": "SFD-178",
     "collectorNumber": "178/221",
-    "name": "Blade of the Ruined King",
+    "name": "Lame du roi déchu",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6552,8 +6833,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper"
+    ],
+    "effect": "ÉQUIPER — [ordre], détruisez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6588,8 +6871,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Accélération"
+    ],
+    "effect": "ACCÉLÉRATION (Vous pouvez payer [1] [ordre] comme coût supplémentaire pour que cette unité arrive préparée.) Lorsque je me déplace vers un champ de bataille, jouez ici trois jetons d'unité Recrue de 1 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6598,7 +6883,7 @@
   {
     "id": "SFD-180",
     "collectorNumber": "180/221",
-    "name": "Fiora - Worthy",
+    "name": "Fiora - Digne",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6619,8 +6904,10 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant"
+    ],
+    "effect": "Lorsqu'une unité que vous contrôlez devient PUISSANTE, vous pouvez payer [ordre] pour la préparer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6628,8 +6915,8 @@
   },
   {
     "id": "SFD-180a",
-    "collectorNumber": "180/221",
-    "name": "Fiora - Worthy",
+    "collectorNumber": "180a/221",
+    "name": "Fiora - Digne",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -6650,8 +6937,10 @@
       "power": []
     },
     "might": 3,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant"
+    ],
+    "effect": "Lorsqu'une unité que vous contrôlez devient PUISSANTE, vous pouvez payer [ordre] pour la préparer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6660,7 +6949,7 @@
   {
     "id": "SFD-181",
     "collectorNumber": "181/221",
-    "name": "Rumble - Mechanized Menace",
+    "name": "Rumble - Menace mécanisée",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6683,8 +6972,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Bouclier"
+    ],
+    "effect": "Vos Mechs ont BOUCLIER. (+1 [might] tant qu'ils défendent.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6693,7 +6984,7 @@
   {
     "id": "SFD-182",
     "collectorNumber": "182/221",
-    "name": "Danger Zone",
+    "name": "Zone de danger",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6724,8 +7015,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction",
+      "Répétition"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) RÉPÉTITION [1] [furie]. Donnez +1 [might] à vos Mechs pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6734,7 +7028,7 @@
   {
     "id": "SFD-183",
     "collectorNumber": "183/221",
-    "name": "Lucian - Purifier",
+    "name": "Lucian - Purificateur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6757,8 +7051,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "Vos Équipements donnent chacun ASSAUT à l'unité équipée. (+1 [might] tant qu'elle attaque.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6767,7 +7063,7 @@
   {
     "id": "SFD-184",
     "collectorNumber": "184/221",
-    "name": "Relentless Pursuit",
+    "name": "Poursuite inlassable",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6798,8 +7094,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Déplacez une unité alliée. Vous pouvez déplacer avec elle jusqu'à un Équipement attaché contrôlé par le même joueur. Ce tour-ci, cette unité a « Lorsque je conquiers, vous pouvez me déplacer vers ma base. »",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6808,7 +7106,7 @@
   {
     "id": "SFD-185",
     "collectorNumber": "185/221",
-    "name": "Draven - Glorious Executioner",
+    "name": "Draven - Exécuteur glorieux",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6832,7 +7130,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je remporte un combat, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6841,7 +7139,7 @@
   {
     "id": "SFD-186",
     "collectorNumber": "186/221",
-    "name": "Spinning Axe",
+    "name": "Hache tournoyante",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6872,8 +7170,12 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Temporaire",
+      "Dégainage rapide",
+      "Équiper"
+    ],
+    "effect": "DÉGAINAGE RAPIDE. ÉQUIPER [furie] ([furie] : attachez cet Équipement à une unité que vous contrôlez.) TEMPORAIRE (Si cet Équipement n'est pas attaché, détruisez-le au début de la phase de début de son contrôleur, avant le décompte des points.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6882,7 +7184,7 @@
   {
     "id": "SFD-187",
     "collectorNumber": "187/221",
-    "name": "Rek'Sai - Void Burrower",
+    "name": "Rek'Sai - Fouisseuse du Néant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6906,7 +7208,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je conquiers, vous pouvez m'épuiser pour révéler les 2 cartes du dessus de votre deck principal. Vous pouvez en bannir une, puis la jouer. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6915,7 +7217,7 @@
   {
     "id": "SFD-188",
     "collectorNumber": "188/221",
-    "name": "Void Rush",
+    "name": "Ruée du Néant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -6947,7 +7249,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Révélez les 2 cartes du dessus de votre deck principal. Vous pouvez en bannir une, puis la jouer en réduisant son coût de [2]. Mettez dans votre main celles que vous n'avez pas bannies.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6956,7 +7258,7 @@
   {
     "id": "SFD-189",
     "collectorNumber": "189/221",
-    "name": "Ornn - Fire Below the Mountain",
+    "name": "Ornn - Feu sous la montagne",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -6979,8 +7281,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [rune]. Utilisez uniquement pour jouer des équipements ou utiliser des capacités d'équipement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -6989,7 +7293,7 @@
   {
     "id": "SFD-190",
     "collectorNumber": "190/221",
-    "name": "Forgefire Cape",
+    "name": "Cape de forgefeu",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7020,8 +7324,11 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper",
+      "Unique"
+    ],
+    "effect": "UNIQUE. ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7030,48 +7337,7 @@
   {
     "id": "SFD-191",
     "collectorNumber": "191/221",
-    "name": "Rabadon's Deathcrown",
-    "set": "Armes spirituelles",
-    "setCode": "SFD",
-    "rarity": "Épique",
-    "variant": "Standard",
-    "type": "Équipement",
-    "supertype": null,
-    "subtypes": [
-      "Ornn"
-    ],
-    "domains": [
-      "Calme",
-      "Esprit"
-    ],
-    "colors": [
-      "Vert",
-      "Bleu"
-    ],
-    "cost": {
-      "energy": 4,
-      "power": [
-        {
-          "amount": 2,
-          "domains": [
-            "Calme",
-            "Esprit"
-          ]
-        }
-      ]
-    },
-    "might": null,
-    "keywords": [],
-    "effect": null,
-    "artist": null,
-    "owned": false,
-    "quantity": 0,
-    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e93d11bdae446762b1932f0327d2ffe489fa4481-744x1039.png"
-  },
-  {
-    "id": "SFD-192",
-    "collectorNumber": "192/221",
-    "name": "Shurelya's Requiem",
+    "name": "Couronne mortelle de Rabadon",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7102,8 +7368,55 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Équiper",
+      "Unique"
+    ],
+    "effect": "UNIQUE. ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.)",
+    "artist": null,
+    "owned": false,
+    "quantity": 0,
+    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e93d11bdae446762b1932f0327d2ffe489fa4481-744x1039.png"
+  },
+  {
+    "id": "SFD-192",
+    "collectorNumber": "192/221",
+    "name": "Requiem de Shurelya",
+    "set": "Armes spirituelles",
+    "setCode": "SFD",
+    "rarity": "Épique",
+    "variant": "Standard",
+    "type": "Équipement",
+    "supertype": "Signature",
+    "subtypes": [
+      "Ornn"
+    ],
+    "domains": [
+      "Calme",
+      "Esprit"
+    ],
+    "colors": [
+      "Vert",
+      "Bleu"
+    ],
+    "cost": {
+      "energy": 4,
+      "power": [
+        {
+          "amount": 2,
+          "domains": [
+            "Calme",
+            "Esprit"
+          ]
+        }
+      ]
+    },
+    "might": null,
+    "keywords": [
+      "Équiper",
+      "Unique"
+    ],
+    "effect": "UNIQUE. ÉQUIPER [calme] ([calme] : attachez cet Équipement à une unité que vous contrôlez.) Lorsque vous jouez cette carte, préparez vos unités.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7112,7 +7425,7 @@
   {
     "id": "SFD-193",
     "collectorNumber": "193/221",
-    "name": "Jax - Grandmaster at Arms",
+    "name": "Jax - Grand maître d'armes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7136,7 +7449,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "[1], [incliner] : attachez un Équipement détaché que vous contrôlez à une unité que vous contrôlez. [incliner] : attachez un Équipement déjà attaché que vous contrôlez à une unité que vous contrôlez.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7145,7 +7458,7 @@
   {
     "id": "SFD-194",
     "collectorNumber": "194/221",
-    "name": "Counter Strike",
+    "name": "Contre-attaque",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7176,8 +7489,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Choisissez une unité. La prochaine fois que des dégâts devraient lui être infligés ce tour-ci, prévenez ces dégâts. Piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7186,7 +7501,7 @@
   {
     "id": "SFD-195",
     "collectorNumber": "195/221",
-    "name": "Irelia - Blade Dancer",
+    "name": "Irelia - Danseuse des lames",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7210,7 +7525,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous choisissez une unité alliée, vous pouvez m'épuiser et payer [rune] pour la préparer. Lorsque je conquiers, vous pouvez payer [1] pour me préparer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7219,7 +7534,7 @@
   {
     "id": "SFD-196",
     "collectorNumber": "196/221",
-    "name": "Defiant Dance",
+    "name": "Danse de défi",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7250,8 +7565,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Donnez +2 [might] à une unité pour ce tour et -2 [might] à une autre unité pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7260,7 +7577,7 @@
   {
     "id": "SFD-197",
     "collectorNumber": "197/221",
-    "name": "Azir - Emperor of the Sands",
+    "name": "Azir - Empereur des sables",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7283,8 +7600,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes"
+    ],
+    "effect": "Vos Soldats de sable ont MAÎTRE D'ARMES. [1], [incliner] : jouez dans votre base un jeton d'unité Soldat de sable de 2 [might]. Utilisez uniquement si vous avez joué un Équipement ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7293,7 +7612,7 @@
   {
     "id": "SFD-198",
     "collectorNumber": "198/221",
-    "name": "Arise!",
+    "name": "Debout !",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7325,7 +7644,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Jouez un jeton d'unité Soldat de sable de 2 [might] pour chaque Équipement que vous contrôlez. Préparez ensuite jusqu'à deux de ces jetons.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7334,7 +7653,7 @@
   {
     "id": "SFD-199",
     "collectorNumber": "199/221",
-    "name": "Ezreal - Prodigal Explorer",
+    "name": "Ezreal - Explorateur prodigue",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7357,8 +7676,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — Piochez 1 carte. Utilisez uniquement si vous avez choisi au moins deux fois des unités et/ou équipements ennemis avec des sorts ou capacités d'unité ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7367,7 +7688,7 @@
   {
     "id": "SFD-200",
     "collectorNumber": "200/221",
-    "name": "Arcane Shift",
+    "name": "Transfert arcanique",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7398,8 +7719,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Action"
+    ],
+    "effect": "ACTION (Jouez pendant votre tour ou lors des confrontations.) Bannissez une unité alliée, puis son propriétaire la joue en ignorant son coût. Infligez 3 dégâts à une unité ennemie sur un champ de bataille. Bannissez cette carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7408,7 +7731,7 @@
   {
     "id": "SFD-201",
     "collectorNumber": "201/221",
-    "name": "Renata Glasc - Chem-Baroness",
+    "name": "Renata Glasc - Baronne de la chimie",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7432,7 +7755,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous ou un allié tenez, vous pouvez m'épuiser pour jouer un jeton d'équipement Or épuisé. Tant que votre score est à 3 points ou moins du score de victoire, vos Or AJOUTENT [1] Énergie supplémentaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7441,7 +7764,7 @@
   {
     "id": "SFD-202",
     "collectorNumber": "202/221",
-    "name": "Hostile Takeover",
+    "name": "OPA hostile",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7472,8 +7795,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Prenez le contrôle d'une unité ennemie sur un champ de bataille. Préparez-la. S'il y a d'autres ennemis, commencez un combat ; sinon, conquérez. À la fin du tour, perdez-en le contrôle et rappelez-la.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7482,7 +7807,7 @@
   {
     "id": "SFD-203",
     "collectorNumber": "203/221",
-    "name": "Sivir - Battle Mistress",
+    "name": "Sivir - Maîtresse de guerre",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7506,7 +7831,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous recyclez une rune, vous pouvez m'épuiser pour jouer un jeton d'équipement Or épuisé. Lorsqu'une ou plusieurs unités ennemies meurent, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7515,7 +7840,7 @@
   {
     "id": "SFD-204",
     "collectorNumber": "204/221",
-    "name": "On the Hunt",
+    "name": "En chasse",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Épique",
@@ -7547,7 +7872,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Préparez vos unités.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7556,7 +7881,7 @@
   {
     "id": "SFD-205",
     "collectorNumber": "205/221",
-    "name": "Fiora - Grand Duelist",
+    "name": "Fiora - Grande duelliste",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Rare",
@@ -7579,8 +7904,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant"
+    ],
+    "effect": "Lorsqu'une de vos unités devient PUISSANTE, vous pouvez m'épuiser pour canaliser 1 rune épuisée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7620,8 +7947,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "RÉACTION (Jouez à tout moment, même avant la résolution des sorts et capacités.) Choisissez une unité alliée et un sort. Contrez ce sort et donnez à cette unité +[might] égal au coût en Énergie du sort pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7630,7 +7959,7 @@
   {
     "id": "SFD-207",
     "collectorNumber": "207/221",
-    "name": "Emperor's Dais",
+    "name": "Estrade de l'Empereur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7646,7 +7975,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, vous pouvez payer [1] et renvoyer une unité que vous contrôlez ici dans la main de son propriétaire pour jouer ici un jeton d'unité Soldat de sable de 2 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7655,7 +7984,7 @@
   {
     "id": "SFD-208",
     "collectorNumber": "208/221",
-    "name": "Forge of the Fluft",
+    "name": "Forge des Flufts",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7671,7 +8000,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Tant que vous contrôlez ce champ de bataille, les légendes alliées ont « [incliner] : attachez un Équipement que vous contrôlez à une unité que vous contrôlez. »",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7680,7 +8009,7 @@
   {
     "id": "SFD-209",
     "collectorNumber": "209/221",
-    "name": "Forgotten Monument",
+    "name": "Monument oublié",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7696,7 +8025,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Les joueurs ne peuvent pas marquer de points ici avant leur troisième tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7705,7 +8034,7 @@
   {
     "id": "SFD-210",
     "collectorNumber": "210/221",
-    "name": "Hall of Legends",
+    "name": "Panthéon des légendes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7721,7 +8050,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, vous pouvez payer [1] pour préparer votre légende.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7730,7 +8059,7 @@
   {
     "id": "SFD-211",
     "collectorNumber": "211/221",
-    "name": "Marai Spire",
+    "name": "Flèche des Marai",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7745,8 +8074,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Répétition"
+    ],
+    "effect": "Tant que vous contrôlez ce champ de bataille, les coûts de RÉPÉTITION alliés coûtent [1] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7755,7 +8086,7 @@
   {
     "id": "SFD-212",
     "collectorNumber": "212/221",
-    "name": "Minefield",
+    "name": "Champ de mines",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7771,7 +8102,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, mettez les 2 cartes du dessus de votre deck principal dans votre défausse.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7780,7 +8111,7 @@
   {
     "id": "SFD-213",
     "collectorNumber": "213/221",
-    "name": "Ornn's Forge",
+    "name": "Forge d'Ornn",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7796,7 +8127,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Tant que vous contrôlez ce champ de bataille, le premier équipement allié non-jeton que vous jouez à chaque tour coûte [1] de moins.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7805,7 +8136,7 @@
   {
     "id": "SFD-214",
     "collectorNumber": "214/221",
-    "name": "Power Nexus",
+    "name": "Nexus de puissance",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7821,7 +8152,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous tenez ici, vous pouvez payer [rune] [rune] [rune] [rune] pour marquer 1 point.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7830,7 +8161,7 @@
   {
     "id": "SFD-215",
     "collectorNumber": "215/221",
-    "name": "Ravenbloom Conservatory",
+    "name": "Conservatoire de Floraison de corbeau",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7846,7 +8177,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous défendez ici, révélez la carte du dessus de votre deck principal. Si c'est un sort, mettez-la dans votre main. Sinon, recyclez-la.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7855,7 +8186,7 @@
   {
     "id": "SFD-216",
     "collectorNumber": "216/221",
-    "name": "Rockfall Path",
+    "name": "Sentier d'éboulement",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7871,7 +8202,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Les unités ne peuvent pas être jouées ici.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7880,7 +8211,7 @@
   {
     "id": "SFD-217",
     "collectorNumber": "217/221",
-    "name": "Seat of Power",
+    "name": "Siège du pouvoir",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7896,7 +8227,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, piochez 1 carte pour chaque autre champ de bataille que vous ou vos alliés contrôlez.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7905,7 +8236,7 @@
   {
     "id": "SFD-218",
     "collectorNumber": "218/221",
-    "name": "Sunken Temple",
+    "name": "Temple englouti",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7920,8 +8251,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant"
+    ],
+    "effect": "Lorsque vous conquérez ici avec une ou plusieurs unités PUISSANTES, vous pouvez payer [1] pour piocher 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7930,7 +8263,7 @@
   {
     "id": "SFD-219",
     "collectorNumber": "219/221",
-    "name": "The Papertree",
+    "name": "L'Arbre de papier",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7946,7 +8279,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous tenez ici, chaque joueur canalise 1 rune épuisée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7955,7 +8288,7 @@
   {
     "id": "SFD-220",
     "collectorNumber": "220/221",
-    "name": "Treasure Hoard",
+    "name": "Trésor amassé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7971,7 +8304,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, vous pouvez payer [1] pour jouer un jeton d'équipement Or épuisé.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -7980,7 +8313,7 @@
   {
     "id": "SFD-221",
     "collectorNumber": "221/221",
-    "name": "Veiled Temple",
+    "name": "Temple voilé",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Peu commune",
@@ -7996,7 +8329,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous conquérez ici, vous pouvez préparer un équipement allié. Si c'est un Équipement, vous pouvez le détacher.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8005,7 +8338,7 @@
   {
     "id": "SFD-222",
     "collectorNumber": "222/221",
-    "name": "Seal of Rage",
+    "name": "Sceau de rage",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8031,8 +8364,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [furie]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8069,8 +8404,10 @@
       ]
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "ASSAUT 3 (+3 [might] tant que j'attaque.) Si un adversaire contrôle un champ de bataille, j'arrive préparée. Lorsque je conquiers, vous pouvez payer [1] pour me renvoyer dans la main de mon propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8107,8 +8444,10 @@
       ]
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "ASSAUT 3 (+3 [might] tant que j'attaque.) Si un adversaire contrôle un champ de bataille, j'arrive préparée. Lorsque je conquiers, vous pouvez payer [1] pour me renvoyer dans la main de mon propriétaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8117,7 +8456,7 @@
   {
     "id": "SFD-224",
     "collectorNumber": "224/221",
-    "name": "Aphelios - Exalted",
+    "name": "Aphelios - Exalté",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8146,7 +8485,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous m'attachez un Équipement, choisissez une option que vous n'avez pas choisie ce tour-ci : préparez 2 runes ; canalisez 1 rune épuisée ; ou renforcez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8155,7 +8494,7 @@
   {
     "id": "SFD-224s",
     "collectorNumber": "224*/221",
-    "name": "Aphelios - Exalted",
+    "name": "Aphelios - Exalté",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8184,7 +8523,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous m'attachez un Équipement, choisissez une option que vous n'avez pas choisie ce tour-ci : préparez 2 runes ; canalisez 1 rune épuisée ; ou renforcez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8193,7 +8532,7 @@
   {
     "id": "SFD-225",
     "collectorNumber": "225/221",
-    "name": "Irelia - Fervent",
+    "name": "Irelia - Fervente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8214,8 +8553,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Lorsque vous me choisissez ou me préparez, donnez-moi +1 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8224,7 +8565,7 @@
   {
     "id": "SFD-225s",
     "collectorNumber": "225*/221",
-    "name": "Irelia - Fervent",
+    "name": "Irelia - Fervente",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8245,8 +8586,10 @@
       "power": []
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Déviation"
+    ],
+    "effect": "DÉVIATION (Les adversaires doivent payer [rune] pour me choisir avec une capacité ou un sort.) Lorsque vous me choisissez ou me préparez, donnez-moi +1 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8255,7 +8598,7 @@
   {
     "id": "SFD-226",
     "collectorNumber": "226/221",
-    "name": "Seal of Focus",
+    "name": "Sceau de concentration",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8281,8 +8624,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [calme]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8320,7 +8665,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque ou défends, donnez -2 [might] à une unité ennemie ici pour ce tour, jusqu'à un minimum de 1 Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8358,7 +8703,7 @@
     },
     "might": 3,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque j'attaque ou défends, donnez -2 [might] à une unité ennemie ici pour ce tour, jusqu'à un minimum de 1 Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8367,7 +8712,7 @@
   {
     "id": "SFD-228",
     "collectorNumber": "228/221",
-    "name": "Bard - Mercurial",
+    "name": "Bard - Mercuriel",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8396,7 +8741,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez épuiser votre légende comme coût supplémentaire pour me jouer. Si vous le faites, déplacez n'importe quel nombre de vos unités vers un champ de bataille ouvert.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8405,7 +8750,7 @@
   {
     "id": "SFD-228s",
     "collectorNumber": "228*/221",
-    "name": "Bard - Mercurial",
+    "name": "Bard - Mercuriel",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8434,7 +8779,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Vous pouvez épuiser votre légende comme coût supplémentaire pour me jouer. Si vous le faites, déplacez n'importe quel nombre de vos unités vers un champ de bataille ouvert.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8443,7 +8788,7 @@
   {
     "id": "SFD-229",
     "collectorNumber": "229/221",
-    "name": "Seal of Insight",
+    "name": "Sceau de perspicacité",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8469,8 +8814,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [esprit]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8507,8 +8854,10 @@
       ]
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Lorsque je défends ou suis joué depuis CACHÉ, révélez les 5 cartes du dessus de votre deck principal. Infligez 1 dégât à une unité ennemie ici pour chaque carte avec CACHÉ révélée de cette manière, puis recyclez ces cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8545,8 +8894,10 @@
       ]
     },
     "might": 2,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Caché"
+    ],
+    "effect": "CACHÉ (Vous pouvez payer [rune] pour jouer cette carte face cachée.) Lorsque je défends ou suis joué depuis CACHÉ, révélez les 5 cartes du dessus de votre deck principal. Infligez 1 dégât à une unité ennemie ici pour chaque carte avec CACHÉ révélée de cette manière, puis recyclez ces cartes.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8555,7 +8906,7 @@
   {
     "id": "SFD-231",
     "collectorNumber": "231/221",
-    "name": "Seal of Strength",
+    "name": "Sceau de force",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8581,8 +8932,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [corps]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8620,7 +8973,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez ou lorsque je conquiers, renforcez-moi. Dépensez mon renfort : donnez-moi +4 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8658,7 +9011,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous me jouez ou lorsque je conquiers, renforcez-moi. Dépensez mon renfort : donnez-moi +4 [might] pour ce tour.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8667,7 +9020,7 @@
   {
     "id": "SFD-233",
     "collectorNumber": "233/221",
-    "name": "Yone - Blademaster",
+    "name": "Yone - Maître des lames",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8695,8 +9048,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Lorsque je conquiers un champ de bataille qui n'était contrôlé par personne, infligez à une unité ennemie dans une base un nombre de dégâts égal à ma Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8705,7 +9061,7 @@
   {
     "id": "SFD-233s",
     "collectorNumber": "233*/221",
-    "name": "Yone - Blademaster",
+    "name": "Yone - Maître des lames",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8733,8 +9089,11 @@
       ]
     },
     "might": 5,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes",
+      "Équiper"
+    ],
+    "effect": "MAÎTRE D'ARMES (Lorsque vous jouez cette unité, vous pouvez lui ÉQUIPER l'un de vos Équipements pour [rune] de moins, même s'il est déjà attaché.) Lorsque je conquiers un champ de bataille qui n'était contrôlé par personne, infligez à une unité ennemie dans une base un nombre de dégâts égal à ma Might.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8743,7 +9102,7 @@
   {
     "id": "SFD-234",
     "collectorNumber": "234/221",
-    "name": "Seal of Discord",
+    "name": "Sceau de discorde",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -8769,8 +9128,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [chaos]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8807,8 +9168,10 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Ganking"
+    ],
+    "effect": "GANKING (Je peux me déplacer d'un champ de bataille à un autre.) La troisième fois que je me déplace pendant un tour, marquez 1 point.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8845,8 +9208,10 @@
       ]
     },
     "might": 4,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Ganking"
+    ],
+    "effect": "GANKING (Je peux me déplacer d'un champ de bataille à un autre.) La troisième fois que je me déplace pendant un tour, marquez 1 point.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8883,8 +9248,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Légion"
+    ],
+    "effect": "LÉGION — Lorsque vous me jouez, préparez-moi. Les autres unités alliées ici ont +1 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8921,8 +9288,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Légion"
+    ],
+    "effect": "LÉGION — Lorsque vous me jouez, préparez-moi. Les autres unités alliées ici ont +1 [might].",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8959,8 +9328,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Vision"
+    ],
+    "effect": "VISION. Lorsque vous recyclez une ou plusieurs cartes, renforcez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -8997,8 +9368,10 @@
       ]
     },
     "might": 6,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Vision"
+    ],
+    "effect": "VISION. Lorsque vous recyclez une ou plusieurs cartes, renforcez une unité alliée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9007,7 +9380,7 @@
   {
     "id": "SFD-238",
     "collectorNumber": "238/221",
-    "name": "Seal of Unity",
+    "name": "Sceau d'unité",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9033,8 +9406,10 @@
       ]
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [ordre]. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9043,7 +9418,7 @@
   {
     "id": "SFD-239",
     "collectorNumber": "239/221",
-    "name": "Soraka - Wanderer",
+    "name": "Soraka - Vagabonde",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9072,7 +9447,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Les dégâts de combat doivent m'être assignés en dernier. Si une autre unité que vous contrôlez ici devait mourir et qu'elle a moins de Might que moi, soignez-la, épuisez-la et rappelez-la à la place.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9081,7 +9456,7 @@
   {
     "id": "SFD-239s",
     "collectorNumber": "239*/221",
-    "name": "Soraka - Wanderer",
+    "name": "Soraka - Vagabonde",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9110,7 +9485,7 @@
     },
     "might": 4,
     "keywords": [],
-    "effect": null,
+    "effect": "Les dégâts de combat doivent m'être assignés en dernier. Si une autre unité que vous contrôlez ici devait mourir et qu'elle a moins de Might que moi, soignez-la, épuisez-la et rappelez-la à la place.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9119,7 +9494,7 @@
   {
     "id": "SFD-240",
     "collectorNumber": "240/221",
-    "name": "Rumble - Mechanized Menace",
+    "name": "Rumble - Menace mécanisée",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9142,8 +9517,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Bouclier"
+    ],
+    "effect": "Vos Mechs ont BOUCLIER. (+1 [might] tant qu'ils défendent.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9152,7 +9529,7 @@
   {
     "id": "SFD-241",
     "collectorNumber": "241/221",
-    "name": "Lucian - Purifier",
+    "name": "Lucian - Purificateur",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9175,8 +9552,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Assaut"
+    ],
+    "effect": "Vos Équipements donnent chacun ASSAUT à l'unité équipée. (+1 [might] tant qu'elle attaque.)",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9185,7 +9564,7 @@
   {
     "id": "SFD-242",
     "collectorNumber": "242/221",
-    "name": "Draven - Glorious Executioner",
+    "name": "Draven - Exécuteur glorieux",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9209,7 +9588,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je remporte un combat, piochez 1 carte.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9218,7 +9597,7 @@
   {
     "id": "SFD-243",
     "collectorNumber": "243/221",
-    "name": "Rek'Sai - Void Burrower",
+    "name": "Rek'Sai - Fouisseuse du Néant",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9242,7 +9621,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque je conquiers, vous pouvez m'épuiser pour révéler les 2 cartes du dessus de votre deck principal. Vous pouvez en bannir une, puis la jouer. Recyclez le reste.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9251,7 +9630,7 @@
   {
     "id": "SFD-244",
     "collectorNumber": "244/221",
-    "name": "Ornn - Fire Below the Mountain",
+    "name": "Ornn - Feu sous la montagne",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9274,8 +9653,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — AJOUTEZ [rune]. Utilisez uniquement pour jouer des équipements ou utiliser des capacités d'équipement.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9284,7 +9665,7 @@
   {
     "id": "SFD-245",
     "collectorNumber": "245/221",
-    "name": "Jax - Grandmaster at Arms",
+    "name": "Jax - Grand maître d'armes",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9308,7 +9689,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "[1], [incliner] : attachez un Équipement détaché que vous contrôlez à une unité que vous contrôlez. [incliner] : attachez un Équipement déjà attaché que vous contrôlez à une unité que vous contrôlez.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9317,7 +9698,7 @@
   {
     "id": "SFD-246",
     "collectorNumber": "246/221",
-    "name": "Irelia - Blade Dancer",
+    "name": "Irelia - Danseuse des lames",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9341,7 +9722,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous choisissez une unité alliée, vous pouvez m'épuiser et payer [rune] pour la préparer. Lorsque je conquiers, vous pouvez payer [1] pour me préparer.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9350,7 +9731,7 @@
   {
     "id": "SFD-247",
     "collectorNumber": "247/221",
-    "name": "Azir - Emperor of the Sands",
+    "name": "Azir - Empereur des sables",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9373,8 +9754,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Maître d'armes"
+    ],
+    "effect": "Vos Soldats de sable ont MAÎTRE D'ARMES. [1], [incliner] : jouez dans votre base un jeton d'unité Soldat de sable de 2 [might]. Utilisez uniquement si vous avez joué un Équipement ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9383,7 +9766,7 @@
   {
     "id": "SFD-248",
     "collectorNumber": "248/221",
-    "name": "Ezreal - Prodigal Explorer",
+    "name": "Ezreal - Explorateur prodigue",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9406,8 +9789,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "[incliner] : RÉACTION — Piochez 1 carte. Utilisez uniquement si vous avez choisi au moins deux fois des unités et/ou équipements ennemis avec des sorts ou capacités d'unité ce tour-ci.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9416,7 +9801,7 @@
   {
     "id": "SFD-249",
     "collectorNumber": "249/221",
-    "name": "Renata Glasc - Chem-Baroness",
+    "name": "Renata Glasc - Baronne de la chimie",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9440,7 +9825,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous ou un allié tenez, vous pouvez m'épuiser pour jouer un jeton d'équipement Or épuisé. Tant que votre score est à 3 points ou moins du score de victoire, vos Or AJOUTENT [1] Énergie supplémentaire.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9449,7 +9834,7 @@
   {
     "id": "SFD-250",
     "collectorNumber": "250/221",
-    "name": "Sivir - Battle Mistress",
+    "name": "Sivir - Maîtresse de guerre",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9473,7 +9858,7 @@
     },
     "might": null,
     "keywords": [],
-    "effect": null,
+    "effect": "Lorsque vous recyclez une rune, vous pouvez m'épuiser pour jouer un jeton d'équipement Or épuisé. Lorsqu'une ou plusieurs unités ennemies meurent, préparez-moi.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9482,7 +9867,7 @@
   {
     "id": "SFD-251",
     "collectorNumber": "251/221",
-    "name": "Fiora - Grand Duelist",
+    "name": "Fiora - Grande duelliste",
     "set": "Armes spirituelles",
     "setCode": "SFD",
     "rarity": "Showcase",
@@ -9505,8 +9890,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": null,
+    "keywords": [
+      "Puissant"
+    ],
+    "effect": "Lorsqu'une de vos unités devient PUISSANTE, vous pouvez m'épuiser pour canaliser 1 rune épuisée.",
     "artist": null,
     "owned": false,
     "quantity": 0,
@@ -9530,8 +9917,10 @@
       "power": []
     },
     "might": null,
-    "keywords": [],
-    "effect": "Détruisez-moi, inclinez-moi : [Réaction] — Ajoutez 1 Énergie. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
+    "keywords": [
+      "Réaction"
+    ],
+    "effect": "Détruisez-moi, [incliner] : RÉACTION — AJOUTEZ [1] Énergie. (Les capacités qui ajoutent des ressources ne peuvent pas recevoir de réaction.)",
     "artist": "Kudos Productions",
     "owned": false,
     "quantity": 0,
