@@ -12,7 +12,7 @@ function Card({
 
   return (
     <div className="card">
-      <div className="card-image-wrapper">
+      <div className={`card-image-wrapper ${!card.owned ? "not-owned" : ""}`}>
         <img
           src={card.image}
           alt={card.name}

@@ -387,3 +387,16 @@ header h1 {
 .wishlist-star.active {
   color: #ffd43b;
 }
+
+.card-image-wrapper.not-owned .card-image {
+  filter: grayscale(0.5) brightness(0.8);
+}
+
+.card-image-wrapper.not-owned::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.10);
+  border-radius: 8px;
+  pointer-events: none;
+}
