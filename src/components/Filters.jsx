@@ -15,6 +15,7 @@ function Filters({
     <div className="filters">
       <input
         type="text"
+        className="search-input"
         placeholder="Rechercher une carte..."
         value={search}
         onChange={(e) => setSearch(e.target.value)}
@@ -59,7 +60,7 @@ function Filters({
         <option value="wishlist">Souhaitées ⭐</option>
       </select>
 
-      <button onClick={onReset}>Réinitialiser</button>
+      <button className="filters-reset" onClick={onReset}>Réinitialiser</button>
     </div>
   );
 }

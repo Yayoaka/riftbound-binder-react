@@ -1,3 +1,5 @@
+import { rarityClass } from "../utils/rarity";
+
 function CardDetailModal({ card, onClose }) {
   if (!card) return null;
 
@@ -32,7 +34,7 @@ function CardDetailModal({ card, onClose }) {
             )}
 
             <div className="modal-tags">
-              <span className="tag">{card.rarity}</span>
+              <span className={`tag rarity-pill ${rarityClass(card.rarity)}`}>{card.rarity}</span>
               {card.type && <span className="tag">{card.type}</span>}
               {card.variant && card.variant !== "Standard" && (
                 <span className="tag">{card.variant}</span>

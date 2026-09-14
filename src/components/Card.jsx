@@ -1,3 +1,5 @@
+import { rarityClass } from "../utils/rarity";
+
 function Card({
   card,
   onToggleOwned,
@@ -11,7 +13,7 @@ function Card({
     hasFoilVariant && (card.rarity === "Commune" || card.rarity === "Peu commune");
 
   return (
-    <div className="card">
+    <div className={`card ${rarityClass(card.rarity)}`}>
       <div className={`card-image-wrapper ${!card.owned ? "not-owned" : ""}`}>
         <img
           src={card.image}
@@ -34,31 +36,34 @@ function Card({
       </div>
 
       <h2 className="card-name">{card.name}</h2>
-      <p className="card-rarity">{card.rarity}</p>
-      <label>
-        <input
-          type="checkbox"
-          checked={card.owned}
-          onChange={(e) => onToggleOwned(card.id, e.target.checked)}
-        />
-        Possédée
-      </label>
+      <p className={`card-rarity-pill ${rarityClass(card.rarity)}`}>{card.rarity}</p>
 
-      {canBeFoil && (
-        <label className="foil-label">
+      <div className="card-actions">
+        <label className="owned-toggle">
           <input
             type="checkbox"
-            checked={card.foil ?? false}
-            onChange={(e) => onToggleFoil(card.id, e.target.checked)}
+            checked={card.owned}
+            onChange={(e) => onToggleOwned(card.id, e.target.checked)}
           />
-          Foil ✨
+          Possédée
         </label>
-      )}
+
+        {canBeFoil && (
+          <label className="foil-label">
+            <input
+              type="checkbox"
+              checked={card.foil ?? false}
+              onChange={(e) => onToggleFoil(card.id, e.target.checked)}
+            />
+            Foil ✨
+          </label>
+        )}
+      </div>
 
       <div className="quantity-controls">
-        <button onClick={() => onChangeQuantity(card.id, -1)}>-</button>
+        <button onClick={() => onChangeQuantity(card.id, -1)} aria-label="Retirer un exemplaire">−</button>
         <span className="qty-value">{card.quantity}</span>
-        <button onClick={() => onChangeQuantity(card.id, 1)}>+</button>
+        <button onClick={() => onChangeQuantity(card.id, 1)} aria-label="Ajouter un exemplaire">+</button>
       </div>
     </div>
   );

@@ -10,7 +10,7 @@ function CardGrid({
   onCardClick,
 }) {
   if (cards.length === 0) {
-    return <p>Aucune carte trouvée.</p>;
+    return <p className="empty-state">Aucune carte trouvée.</p>;
   }
 
   return (

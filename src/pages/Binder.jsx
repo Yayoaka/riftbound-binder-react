@@ -190,23 +190,29 @@ function Binder({ title, cardsData, storageKey, hasFoilVariant = false }) {
   }
 
   return (
-    <div>
-      <Link to="/" className="back-link">← Retour aux licences</Link>
-      <h1>{title}</h1>
-      <Filters
-        search={search} setSearch={setSearch}
-        set={set} setSet={setSet}
-        rarity={rarity} setRarity={setRarity}
-        owned={owned} setOwned={setOwned}
-        type={type} setType={setType}
-        domain={domain} setDomain={setDomain}
-        onReset={handleReset}
-        availableSets={availableSets}
-        availableRarities={availableRarities}
-        availableTypes={availableTypes}
-        availableDomains={availableDomains}
-      />
-      <Progress cards={cards} />
+    <div className="binder-page">
+      <div className="binder-header">
+        <Link to="/" className="back-link">← Retour aux licences</Link>
+        <h1>{title}</h1>
+      </div>
+
+      <div className="binder-toolbar">
+        <Filters
+          search={search} setSearch={setSearch}
+          set={set} setSet={setSet}
+          rarity={rarity} setRarity={setRarity}
+          owned={owned} setOwned={setOwned}
+          type={type} setType={setType}
+          domain={domain} setDomain={setDomain}
+          onReset={handleReset}
+          availableSets={availableSets}
+          availableRarities={availableRarities}
+          availableTypes={availableTypes}
+          availableDomains={availableDomains}
+        />
+        <Progress cards={cards} />
+      </div>
+
       <CardGrid
         cards={cardsToShow}
         onToggleOwned={toggleOwned}
